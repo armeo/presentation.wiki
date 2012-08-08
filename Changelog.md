@@ -11,6 +11,7 @@
 - Disable 3D links in IE and more accurate CSS feature detection
 - CSS is more relative in sizing to allow for low resolutions. Thanks [StereotypicalApps](https://github.com/StereotypicalApps)
 - PDF export ([instructions](https://github.com/hakimel/reveal.js#pdf-export))
+- Revamped CSS to enable theming, themes now live separately from main.css in /css/theme 
 
 #### 1.4
 - Main ```#reveal container``` is now selected via a class instead of ID
