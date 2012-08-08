@@ -1,5 +1,6 @@
-Welcome to the reveal.js wiki!
+## Index
+- [Changelog](https://github.com/hakimel/reveal.js/wiki/Changelog): Up-to-date version history.
+- [Examples](https://github.com/hakimel/reveal.js/wiki/Example-Presentations): Presentations created with reveal.js, add your own!
+- [Browser Support](https://github.com/hakimel/reveal.js/wiki/Changelog): Explanation of browser support and fallbacks.
 
-You might want to view the page on [[Browser Support]], or maybe the [[Changelog]]. 
-
-Feel free to add to this wiki - if you dare!
+Feel free to add/edit pages if you think something's missing!
