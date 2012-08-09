@@ -1,4 +1,4 @@
-#### 1.5 (master/beta)
+#### 2.0 (master/beta)
 - New API method ```Reveal.getPreviousSlide()```
 - New API method ```Reveal.getCurrentSlide()```
 - New API method ```Reveal.getIndices()```
