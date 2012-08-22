@@ -24,3 +24,4 @@ Feel free to edit this page and add your own.
 * [Herrljunga Cider](http://herrljungacider.se/uk/campaign/)
 * [PhoneGap Pain Points](http://phonegap-pain-points.appspot.com/) by [Pamela Fox](https://github.com/pamelafox)
 * [Using HTML5 To Power Your Game Production](http://www.blitzgamesstudios.com/blitztech/html5-presentation) by Richard Hackett
+* [UX Training](http://presentations.edmoremoyo.com/slides/UX/) by [Edmore Moyo](http://edmoremoyo.com/)
