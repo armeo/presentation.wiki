@@ -25,3 +25,4 @@ Feel free to edit this page and add your own.
 * [PhoneGap Pain Points](http://phonegap-pain-points.appspot.com/) by [Pamela Fox](https://github.com/pamelafox)
 * [Using HTML5 To Power Your Game Production](http://www.blitzgamesstudios.com/blitztech/html5-presentation) by Richard Hackett
 * [UX Training](http://presentations.edmoremoyo.com/slides/UX/) by [Edmore Moyo](http://edmoremoyo.com/)
+* [Git Introduction](http://git-intro.redhoterlang.org/) by [etnt](https://github.com/etnt)
