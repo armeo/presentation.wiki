@@ -26,3 +26,5 @@ Feel free to edit this page and add your own.
 * [Using HTML5 To Power Your Game Production](http://www.blitzgamesstudios.com/blitztech/html5-presentation) by Richard Hackett
 * [UX Training](http://presentations.edmoremoyo.com/slides/UX/) by [Edmore Moyo](http://edmoremoyo.com/)
 * [Git Introduction](http://git-intro.redhoterlang.org/) by [etnt](https://github.com/etnt)
+* [Using Residue Conservation To Predict Protein Interactions](http://knuther.cs.wwu.edu/~bucherj/reveal.js/)
+* [Ocean Geodesign Using Real-Time Web Technologies](http://mcclintock-lab.github.com/esri-uc-presentation-2012/#/)
