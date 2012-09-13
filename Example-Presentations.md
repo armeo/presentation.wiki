@@ -30,3 +30,4 @@ Feel free to edit this page and add your own.
 * [Ocean Geodesign Using Real-Time Web Technologies](http://mcclintock-lab.github.com/esri-uc-presentation-2012/#/)
 * [Presentation for a new Streetsoccer urban game (in French)] (http://www.photonautes-associes.fr/streetsoccer/siteV2/) by [Bruno auvergne](https://twitter.com/Photonautes)
 * [Design For Programmers](http://www.adidahiya.com/design.html)
+* [Pure, functional JavaScript](http://cjohansen.no/talks/2012/javazone/) ([video](http://vimeo.com/49384334)) by [Christian Johansen](https://github.com/cjohansen)
