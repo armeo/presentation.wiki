@@ -17,6 +17,8 @@
 - Support for named internal links, [instructions](https://github.com/hakimel/reveal.js#internal-links) in the readme [#55](https://github.com/hakimel/reveal.js/issues/55)
 - Added Sky theme
 - Fixed issue with multiline text in ```<small>```
+- The overview mode can now be disabled via the ```overview``` config option
+- Support for markdown in notes
 
 #### 1.4
 - Main ```#reveal container``` is now selected via a class instead of ID
