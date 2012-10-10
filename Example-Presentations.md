@@ -33,3 +33,4 @@ Feel free to edit this page and add your own.
 * [Pure, functional JavaScript](http://cjohansen.no/talks/2012/javazone/) ([video](http://vimeo.com/49384334)) by [Christian Johansen](https://github.com/cjohansen)
 * [Writing Awesome Code](http://slides.drublic.de/awesome-code/)
 * [The State of JavaScript](http://brendaneich.github.com/Strange-Loop-2012/) by [Brendan Eich](https://github.com/brendaneich)
+* [Techniques de compression de code] (http://ehouais.net/talks/2012/javascript-demos) (french) by [Philippe Deschaseaux](https://twitter.com/ehouais)
