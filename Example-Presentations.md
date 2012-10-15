@@ -35,3 +35,4 @@ Feel free to edit this page and add your own.
 * [The State of JavaScript](http://brendaneich.github.com/Strange-Loop-2012/) by [Brendan Eich](https://github.com/brendaneich)
 * [Javascript : techniques de compression de code] (http://ehouais.net/talks/2012/javascript-demos) (french) by [Philippe Deschaseaux](https://twitter.com/ehouais)
 * [Backbone.js](http://www.rvl.io/mindelusions/backbonejs) by [Anthony Decena](https://github.com/mindelusions)
+* [Wedding e-Invitation](http://diezoncedoce.com) (spanish) by [@tuxtitlan](http://twitter.com/tuxtitlan)
