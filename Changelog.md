@@ -7,6 +7,7 @@
 - Updates to navigation API naming ([470cabaea](https://github.com/hakimel/reveal.js/commit/470cabaea81626b9983923cbe59bc6bbc673a169))
 - Press 'f' to activate fullscreen. Thanks [Michael Kühnel](https://github.com/mischah)
 - Themes were made more modular and converted to Sass
+- Added many different fragment styles
 
 #### 2.0 ([download](https://github.com/downloads/hakimel/reveal.js/reveal.js-2.0.zip))
 - New API method ```Reveal.getPreviousSlide()```
