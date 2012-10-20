@@ -4,6 +4,7 @@
 - Added 'paused' mode which be reached by pressing b or .
 - Added 'zoom' transition
 - Improvements to touch interaction
+- Updates to navigation API naming ([470cabaea](https://github.com/hakimel/reveal.js/commit/470cabaea81626b9983923cbe59bc6bbc673a169))
 - Press 'f' to activate fullscreen. Thanks [Michael Kühnel](https://github.com/mischah)
 - Themes were made more modular and converted to Sass
 
