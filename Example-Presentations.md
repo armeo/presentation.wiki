@@ -39,3 +39,4 @@ Feel free to edit this page and add your own.
 * [Teaching Nodebots to Walk, with JavaScript](https://dl.dropbox.com/u/3531958/empirejs/index.html) by [Rick Waldron](http://github.com/rwldrn) at EmpireJS
 * [JavaScript: The Real Bad Parts](http://johnkpaul.github.com/presentations/empirejs/javascript-bad-parts/) by [John K. Paul](https://github.com/johnkpaul) at EmpireJS
 * [Hacking ASTs](http://alexsexton.com/talks/hackingasts/) by [Alex Sexton](https://github.com/SlexAxton) at EmpireJS
+* [Future Friendly Web Design for Libraries] (http://www.ns4lib.com/talks/future-friendly) by [Michael Schofield] (https://github.com/michaelschofield)
