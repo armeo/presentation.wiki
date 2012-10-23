@@ -8,6 +8,8 @@
 - Press 'f' to activate fullscreen. Thanks [Michael Kühnel](https://github.com/mischah)
 - Themes were made more modular and converted to Sass
 - Added many different fragment styles
+- postMessage-based speaker notes (see https://github.com/hakimel/reveal.js#speaker-notes)
+- Converted arrows from unicode to CSS borders
 
 #### 2.0 ([download](https://github.com/downloads/hakimel/reveal.js/reveal.js-2.0.zip))
 - New API method ```Reveal.getPreviousSlide()```
