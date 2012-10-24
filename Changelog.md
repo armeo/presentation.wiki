@@ -11,7 +11,7 @@
 - postMessage-based speaker notes (see https://github.com/hakimel/reveal.js#speaker-notes)
 - Converted arrows from unicode to CSS borders
 
-#### 2.0 ([download](https://github.com/downloads/hakimel/reveal.js/reveal.js-2.0.zip))
+#### 2.0 ([download](https://github.com/downloads/hakimel/reveal.js/reveal.js-2.0.zip)) - 2012-Sep-21
 - New API method ```Reveal.getPreviousSlide()```
 - New API method ```Reveal.getCurrentSlide()```
 - New API method ```Reveal.getIndices()```
