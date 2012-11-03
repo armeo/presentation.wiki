@@ -40,3 +40,4 @@ Feel free to edit this page and add your own.
 * [JavaScript: The Real Bad Parts](http://johnkpaul.github.com/presentations/empirejs/javascript-bad-parts/) by [John K. Paul](https://github.com/johnkpaul) at EmpireJS
 * [Hacking ASTs](http://alexsexton.com/talks/hackingasts/) by [Alex Sexton](https://github.com/SlexAxton) at EmpireJS
 * [Future Friendly Web Design for Libraries] (http://www.ns4lib.com/talks/future-friendly) by [Michael Schofield] (https://github.com/michaelschofield)
+* [Showcasing mobile websites for vacation in Germany] (http://www.accessio.mobi/rvl/urlaub-deutschland.cfm) by [Eckard Ritter] (https://github.com/xsmobi)
