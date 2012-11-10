@@ -1,4 +1,8 @@
-#### 2.1 (master/beta)
+#### 2.2 (dev/beta)
+- Support for vertically centered slides via the ```center``` config option
+- Additional media queries (incl vertical) to support smaller screens
+
+#### 2.1 ([download](https://github.com/downloads/hakimel/reveal.js/reveal.js-2.1.zip)) - 2012-Nov-10
 - Primary styles moved from main.css to reveal.css
 - The 'progress' and 'controls' DOM elements are now created via JavaScript if they don't exist in the presentation HTML
 - Added 'paused' mode which be reached by pressing b or .
