@@ -1,6 +1,7 @@
 #### 2.2 (dev/beta)
 - Support for vertically centered slides via the ```center``` config option
 - Additional media queries (incl vertical) to support smaller screens
+- When available, slide ID's are written to the URL hash instead of /h/v index
 
 #### 2.1 ([download](https://github.com/downloads/hakimel/reveal.js/reveal.js-2.1.zip)) - 10-11-2012
 - Primary styles moved from main.css to reveal.css
