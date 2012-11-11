@@ -1,4 +1,4 @@
-## Articles about and Tutorials 
+#### Articles about and Tutorials 
 
 "Template for reveal.js presentations using Sinatra web framework"  
 https://github.com/nicolasiensen/reveal.js-sinatra
