@@ -21,4 +21,7 @@ http://blattchat.com/2012/09/26/reveal-js-with-css-custom-filters
 #### Third party plugins
 
 "Advance through your reveal.js presentation slides by waving in front of your webcam"  
-https://github.com/functino/reveal.js-wave-plugin ([Demo](http://functino.github.com/reveal.js-wave-plugin/))
+https://github.com/functino/reveal.js-wave-plugin ([Demo](http://functino.github.com/reveal.js-wave-plugin/))  
+
+"Use your gamepad as a remote to advance through your slides"
+https://github.com/functino/reveal.js-gamepad-plugin
