@@ -7,6 +7,7 @@
 - Navigating back to a vertical stack now maintains the previously selected vertical slide
 - Vertical slides are counted towards the progress bar
 - Added postmessage plugin
+- Added Night theme
 
 #### 2.1 ([download](https://github.com/downloads/hakimel/reveal.js/reveal.js-2.1.zip)) - 10-11-2012
 - Primary styles moved from main.css to reveal.css
