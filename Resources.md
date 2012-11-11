@@ -17,3 +17,8 @@ http://www.noupe.com/javascript/presentations-with-reveal-js-html5-better-than-p
 
 "Reveal.js with CSS Custom Filters"  
 http://blattchat.com/2012/09/26/reveal-js-with-css-custom-filters
+
+#### Third party plugins
+
+"Advance through your reveal.js presentation slides by waving in front of your webcam"  
+https://github.com/functino/reveal.js-wave-plugin ([Demo](http://functino.github.com/reveal.js-wave-plugin/))
