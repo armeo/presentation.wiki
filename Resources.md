@@ -1,0 +1,19 @@
+## Articles about and Tutorials 
+
+"Template for reveal.js presentations using Sinatra web framework"
+https://github.com/nicolasiensen/reveal.js-sinatra
+
+"Add Edge Animate Compositions to Reveal.js"
+http://blog.terrenceryan.com/add-edge-animate-compositions-to-reveal-js/
+
+"Adding mouse click navigation to Reveal.js"
+http://www.raymondcamden.com/index.cfm/2012/10/20/Adding-mouse-click-navigation-to-revealjs
+
+"Push reveal.js notes into the console"
+http://www.raymondcamden.com/index.cfm/2012/8/15/Push-revealjs-notes-into-the-console
+
+"Presentations With Reveal.js and HTML5: Better Than PowerPoint"
+http://www.noupe.com/javascript/presentations-with-reveal-js-html5-better-than-powerpoint-72609.html
+
+"Reveal.js with CSS Custom Filters"
+http://blattchat.com/2012/09/26/reveal-js-with-css-custom-filters
