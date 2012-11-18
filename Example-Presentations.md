@@ -41,3 +41,5 @@ Feel free to edit this page and add your own.
 * [Hacking ASTs](http://alexsexton.com/talks/hackingasts/) by [Alex Sexton](https://github.com/SlexAxton) at EmpireJS
 * [Future Friendly Web Design for Libraries] (http://www.ns4lib.com/talks/future-friendly) by [Michael Schofield] (https://github.com/michaelschofield)
 * [Showcasing mobile websites for vacation in Germany] (http://www.accessio.mobi/rvl/urlaub-deutschland.cfm) by [Eckard Ritter] (https://github.com/xsmobi)
+* [Video streaming on the Web](http://arild.github.com/fagdag_aug2012)
+* [Knockout.js for complex UI](http://arild.github.com/fagdag_nov2012)
