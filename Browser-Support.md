@@ -14,3 +14,6 @@ Currently, reveal.js has five tiers of browser support:
 5th tier: __IE7 and lower__, __all non-JavaScript browsers__.  
 
 (When no version # is specified, the current version, the previous version, and the next version are supported)
+
+## Chrome GPU Blacklist
+Some graphics cards are blacklisted in Chrome which leads to unexpected visual results. If affected you may see either bad performance as Chrome has fallen back on software rasterization or you may not get any 3D effects at all. You can try running chrome with the ```--ignore-gpu-blacklist``` flag to work around this.
