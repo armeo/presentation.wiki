@@ -12,6 +12,7 @@
 - Added grunt.js build script (see https://github.com/hakimel/reveal.js#development-environment)
 - Added remotes.io (touch remote control) plugin 
 - The ```slide()``` method now accepts a fragment index argument (``````slide( indexh, indexv, indexf )``````)
+- RTL support via ```rtl: true``` config option, please test and file issues 
 
 #### 2.1 ([download](https://github.com/downloads/hakimel/reveal.js/reveal.js-2.1.zip)) - 2012-Oct-11
 - Primary styles moved from main.css to reveal.css
