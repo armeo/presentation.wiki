@@ -43,3 +43,4 @@ Feel free to edit this page and add your own.
 * [Showcasing mobile websites for vacation in Germany] (http://www.accessio.mobi/rvl/urlaub-deutschland.cfm) by [Eckard Ritter] (https://github.com/xsmobi)
 * [Video streaming on the Web](http://arild.github.com/fagdag_aug2012)
 * [Knockout.js for dealing with complex UI](http://arild.github.com/fagdag_nov2012)
+* [Machine Learning Tutorial](http://www.cip.ifi.lmu.de/~nickel/iswc2012-slides/) by [Maximilian Nickel](http://www.cip.ifi.lmu.de/~nickel/)
