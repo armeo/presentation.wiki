@@ -46,3 +46,4 @@ Feel free to edit this page and add your own.
 * [Machine Learning Tutorial](http://www.cip.ifi.lmu.de/~nickel/iswc2012-slides/) by [Maximilian Nickel](http://www.cip.ifi.lmu.de/~nickel/)
 * [Visualizing 50 years of The Rolling Stones](http://vizzuality.github.com/rollingstonesmap/) by [@saleiva](http://twitter.com/saleiva)
 * [Introduction to Haskell](http://shuklan.com/haskell/lec01.html) by [Nishant Shukla](http://shuklan.com)
+* [WebGL through Three JS](http://dimroc.github.com/reveal.js-threejs/) by [Dimitri Roche](https://github.com/dimroc)
