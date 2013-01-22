@@ -48,3 +48,4 @@ Feel free to edit this page and add your own.
 * [Introduction to Haskell](http://shuklan.com/haskell/lec01.html) by [Nishant Shukla](http://shuklan.com)
 * [WebGL through Three JS](http://dimroc.github.com/reveal.js-threejs/) by [Dimitri Roche](https://github.com/dimroc)
 * [Bootstrap presentation] (http://hellopixel.net/bootstrap-pres) by [@simo_endre] (http://twitter.com/simo_endre)
+* [Web studio site] (http://limehat.ru) by [Stanislav Feldman] (https://github.com/stanislavfeldman)
