@@ -49,3 +49,4 @@ Feel free to edit this page and add your own.
 * [WebGL through Three JS](http://dimroc.github.com/reveal.js-threejs/) by [Dimitri Roche](https://github.com/dimroc)
 * [Bootstrap presentation] (http://hellopixel.net/bootstrap-pres) by [@simo_endre] (http://twitter.com/simo_endre)
 * [Limehat studio site] (http://limehat.ru) by [Stanislav Feldman] (https://github.com/stanislavfeldman)
+* [Amazon Dynamo und Riak (german)](bastinat0r.de/presi) by [bastinat0r](https://github.com/bastinat0r)
