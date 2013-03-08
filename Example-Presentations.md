@@ -1,7 +1,7 @@
 Feel free to edit this page and add your own.
 
 * http://lab.hakim.se/reveal-js/ (original demo)
-* https://www.wello.com/how-it-works/ by [@elgcreative for @wearewello](http://twitter.com/elgcreative)
+* https://www.wello.com/how-it-works/ by [@elgcreative](http://twitter.com/elgcreative)
 * http://www.ideapolisagency.com/ by [@achrafkassioui](http://twitter.com/achrafkassioui)
 * http://lucienfrelin.com/ by [@lucienfrelin](http://twitter.com/lucienfrelin)
 * http://creatorrr.github.com/ThePoet/
