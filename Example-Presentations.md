@@ -1,6 +1,7 @@
 Feel free to edit this page and add your own.
 
 * http://lab.hakim.se/reveal-js/ (original demo)
+* http://zendev.com.br/apresentacao/ by [@edbizarro](https://github.com/edbizarro)
 * https://www.wello.co/how-it-works/ by [@elgcreative](http://twitter.com/elgcreative)
 * http://www.ideapolisagency.com/ by [@achrafkassioui](http://twitter.com/achrafkassioui)
 * http://lucienfrelin.com/ by [@lucienfrelin](http://twitter.com/lucienfrelin)
