@@ -1,4 +1,7 @@
-#### 2.3 (master/beta)
+#### 2.4 (master/beta)
+- TBD
+
+#### 2.3 ([download](https://github.com/hakimel/reveal.js/archive/v2.3.zip)) - 2013-Mar-17
 - Presentations now scale uniformly to fit any display size, [more info](https://github.com/hakimel/reveal.js#presentation-size)
 - Prevent keyboard navigation while presentation is paused
 - Fixed header word-breaks, will now properly hyphenate
