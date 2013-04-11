@@ -1,11 +1,10 @@
 Currently, reveal.js has five tiers of browser support: 
 
 1. 3D Transforms version
-2. 2D UI with only linear and page animations
+2. 2D UI with only linear animations
 3. 2D UI with no animation
 4. 2D UI showing all slides in a vertical row
 5. Absolutely no support - either nothing shown onscreen or screen contents mangled/disfigured
-(Ignoring ESC key support as it would complicate things)
 
 1st tier: __Chrome__, __Safari__, __Firefox__, and __IE10__.  
 2nd tier: __Opera__, __Maxthon__, Android 2.3.7 stock browser, Dolphin 9.  
