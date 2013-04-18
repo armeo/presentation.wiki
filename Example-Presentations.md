@@ -55,3 +55,4 @@ Feel free to edit this page and add your own.
 * [Amazon Dynamo und Riak (german)](bastinat0r.de/presi) by [bastinat0r](https://github.com/bastinat0r)
 * [D3.js 101: A Technical Intro](http://scottcheng.github.com/d3js-101/) by [Scott Cheng](http://scottcheng.com/)
 * [Resume 'Revealed'](http://david.coullet.info) by [@Joshu42](https://github.com/joshu42)
+* [Presentations for Programmers](http://marcduiker.azurewebsites.net/presentations/presentations%20for%20programmers.html#/) by [@marcduiker]
