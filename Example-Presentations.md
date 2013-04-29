@@ -57,3 +57,4 @@ Feel free to edit this page and add your own.
 * [Resume 'Revealed'](http://david.coullet.info) by [@Joshu42](https://github.com/joshu42)
 * [Presentations for Programmers](http://marcduiker.azurewebsites.net/presentations/presentations%20for%20programmers.html#/) by [@marcduiker](http://twitter.com/@marcduiker)
 * [Org-Reveal: Exports Org-mode text to Reveal.js presentation](http://naga-eda.org/home/yujie/org-reveal/#/) by [Yujie Wen](https://github.com/yjwen)
+* [M-Comerce: O E-Comerce móbil](http://anavallasuiza.com/share/presentations/conecom/) (Galician language) by [Lito](https://github.com/eusonlito)
