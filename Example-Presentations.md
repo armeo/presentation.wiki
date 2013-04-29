@@ -56,3 +56,4 @@ Feel free to edit this page and add your own.
 * [D3.js 101: A Technical Intro](http://scottcheng.github.com/d3js-101/) by [Scott Cheng](http://scottcheng.com/)
 * [Resume 'Revealed'](http://david.coullet.info) by [@Joshu42](https://github.com/joshu42)
 * [Presentations for Programmers](http://marcduiker.azurewebsites.net/presentations/presentations%20for%20programmers.html#/) by [@marcduiker](http://twitter.com/@marcduiker)
+* [Org-Reveal: Exports Org-mode text to Reveal.js presentation](http://naga-eda.org/home/yujie/org-reveal/#/) by [Yujie Wen](https://github.com/yjwen)
