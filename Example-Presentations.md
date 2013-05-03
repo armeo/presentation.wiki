@@ -59,3 +59,4 @@ Feel free to edit this page and add your own.
 * [Org-Reveal: Exports Org-mode text to Reveal.js presentation](http://naga-eda.org/home/yujie/org-reveal/#/) by [Yujie Wen](https://github.com/yjwen)
 * [M-Commerce: O E-Commerce móbil](http://anavallasuiza.com/share/presentations/conecom/) (Galician language) by [Lito](https://github.com/eusonlito)
 * [Portfolio of Ian Spiro](http://ianspiro.com/portfolio/)
+* [Helping Parents and Kids Navigate Addictions and Technology](http://rosslaird.com/presentations/parents/) by [Ross Laird](https://github.com/rosslaird)
