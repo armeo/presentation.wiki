@@ -18,7 +18,7 @@ http://www.noupe.com/javascript/presentations-with-reveal-js-html5-better-than-p
 "Reveal.js with CSS Custom Filters"  
 http://blattchat.com/2012/09/26/reveal-js-with-css-custom-filters
 
-"Reveal.js Tutorial-Reveal.js for Beginners"
+"Reveal.js Tutorial-Reveal.js for Beginners" 
 http://htmlcheats.com/reveal-js/reveal-js-tutorial-reveal-js-for-beginners/
 
 #### Third party plugins
