@@ -187,7 +187,7 @@
 - Slides now have unique URL's
 - A basic API to invoke navigation was added
 
-#### 0.1
+#### 0.1 - 2011-Apt-02
 
 - First release
 - Transitions and a white theme
