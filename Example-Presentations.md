@@ -60,3 +60,4 @@ Feel free to edit this page and add your own.
 * [M-Commerce: O E-Commerce móbil](http://anavallasuiza.com/share/presentations/conecom/) (Galician language) by [Lito](https://github.com/eusonlito)
 * [Portfolio of Ian Spiro](http://ianspiro.com/portfolio/)
 * [Helping Parents and Kids Navigate Addictions and Technology](http://rosslaird.com/presentations/parents/) by [Ross Laird](https://github.com/rosslaird)
+* [Get well soon Glenn!](http://anee.me/glenn)
