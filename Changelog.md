@@ -1,3 +1,9 @@
+---
+
+#### The changelog has relocated to <https://github.com/hakimel/reveal.js/releases>
+
+---
+
 #### 2.5 (master/beta)
 - MS touch support ([#450](http://github.com/hakimel/reveal.js/issues/450))
 - Keyboard binding config ([more info](https://github.com/hakimel/reveal.js#keyboard-bindings))
