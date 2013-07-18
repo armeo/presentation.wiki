@@ -65,3 +65,5 @@ Feel free to edit this page and add your own.
 * [Get well soon Glenn!](http://anee.me/glenn) by [Aneesh Dogra](http://anee.me)
 * [Renault Société](http://www.societe.co.za/) by Kobus Myburgh
 * [Design best practice for a re-usable CSS](http://www.inpixelitrust.fr/conf/web5-2013-demo/) by Stéphanie Walter
+* [I Didn't Know My Browser Can Do That!](http://blattchat.com/presos/MyBrowserCanDoThat/) by Alan Greenblatt
+* [Big web app? Compile it!](http://kripken.github.io/mloc_emscripten_talk/) by Alon Zakai
