@@ -21,6 +21,9 @@ http://blattchat.com/2012/09/26/reveal-js-with-css-custom-filters
 "Reveal.js Tutorial-Reveal.js for Beginners"  
 http://htmlcheats.com/reveal-js/reveal-js-tutorial-reveal-js-for-beginners/
 
+"Reveal.js on Hacker Notes"  
+http://www.thehackernotes.com/hakimel/reveal.js
+
 #### Third party plugins
 
 Advance through your reveal.js presentation slides by waving in front of your webcam  
