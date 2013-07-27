@@ -68,3 +68,4 @@ Feel free to edit this page and add your own.
 * [I Didn't Know My Browser Can Do That!](http://blattchat.com/presos/MyBrowserCanDoThat/) by Alan Greenblatt
 * [Big web app? Compile it!](http://kripken.github.io/mloc_emscripten_talk/) by Alon Zakai
 * [Blueseed](http://blueseed.co/presentations/startups.html) - the visa-free startup ship for entrepreneurs, by [Dan Dascalescu](http://dandascalescu.com)
+* [Ideamart ideabash](http://pasindu.us/ideamart) reveal.js + Meny for a social feed on the slides by [Pasindu De Silva ](http://pasindu.us)
