@@ -5,7 +5,7 @@ Feel free to edit this page and add your own.
 * [Try Raspberry Pi](http://imcaspar.github.com/try-respi/) by [@imcaspar](https://github.com/imcaspar)
 * http://zendev.com.br/apresentacao/ by [@edbizarro](https://github.com/edbizarro)
 * http://zackdesario.com/  my portfolio site with this awesome slideshow
-* https://www.wello.co/how-it-works/ by [@elgcreative](http://twitter.com/elgcreative)
+* https://www.wello.com/how-it-works/ by [@elgcreative](http://twitter.com/elgcreative)
 * http://www.ideapolisagency.com/ by [@achrafkassioui](http://twitter.com/achrafkassioui)
 * http://lucienfrelin.com/ by [@lucienfrelin](http://twitter.com/lucienfrelin)
 * http://creatorrr.github.com/ThePoet/
