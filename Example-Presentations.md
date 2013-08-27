@@ -70,3 +70,4 @@ Feel free to edit this page and add your own.
 * [Blueseed](http://blueseed.co/presentations/startups.html) - the visa-free startup ship for entrepreneurs, by [Dan Dascalescu](http://dandascalescu.com)
 * [Ideamart ideabash](http://pasindu.us/ideamart) reveal.js + Meny for a social feed on the slides by [Pasindu De Silva ](http://pasindu.us)
 * [AngularJS 1.2 Animation Changes](http://slides.yearofmoo.com/1-2-animations-presentation/index.html) by Matias Niemelä
+* [Using NodeJS to automate build and deploy - BrazilJS 2013](http://bitbonsai.com/braziljs2013) by Mauricio Wolff (@bitbonsai)
