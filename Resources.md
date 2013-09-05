@@ -1,6 +1,6 @@
 #### Articles about and Tutorials 
 
-"Detailed video walkthrough of reveal.js on lynda.com" 
+"Detailed video walkthrough of reveal.js on lynda.com"  
 http://www.lynda.com/CSS-tutorials/Online-Presentations-revealjs/137904-2.html
 
 "Template for reveal.js presentations using Sinatra web framework"  
