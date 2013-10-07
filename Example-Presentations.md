@@ -1,6 +1,7 @@
 Feel free to edit this page and add your own.
 
 * http://lab.hakim.se/reveal-js/ (original demo)
+* [Intro to RubyMotion](http://gantman.github.io/RubyMotion-Intro/) by [Gant Laborde](http://www.iconoclastlabs.com/)
 * [Renault Société] (http://www.societe.co.za) by [Promise Digital] (http://www.promisedigital.co.za)
 * [Try Raspberry Pi](http://imcaspar.github.com/try-respi/) by [@imcaspar](https://github.com/imcaspar)
 * http://zendev.com.br/apresentacao/ by [@edbizarro](https://github.com/edbizarro)
