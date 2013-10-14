@@ -33,6 +33,8 @@ Feel free to edit this page and add your own.
 * [Using HTML5 To Power Your Game Production](http://www.blitzgamesstudios.com/blitztech/html5-presentation) by Richard Hackett
 * [UX Training](http://talks.edmoremoyo.com/slides/UX/) by [Edmore Moyo](http://edmoremoyo.com/)
 * [Git Introduction](http://git-intro.redhoterlang.org/) by [etnt](https://github.com/etnt)
+* [Git Introduction - Part I](http://opensourcesoftwarepractice.org/Git-Introduction-Part-I) by [@luisibanez](https://github.com/luisibanez)
+* [Git Introduction - Part II](http://opensourcesoftwarepractice.org/Git-Introduction-Part-II) by [@luisibanez](https://github.com/luisibanez)
 * [Using Residue Conservation To Predict Protein Interactions](http://knuther.cs.wwu.edu/~bucherj/reveal.js/)
 * [Ocean Geodesign Using Real-Time Web Technologies](http://mcclintock-lab.github.com/esri-uc-presentation-2012/#/)
 * [Presentation for a new Streetsoccer urban game (in French)] (http://www.photonautes-associes.fr/streetsoccer/siteV2/) by [Bruno auvergne](https://twitter.com/Photonautes)
@@ -76,3 +78,5 @@ Feel free to edit this page and add your own.
 * [JSR-352, Spring Batch, and You - SpringOne2GX 2013](http://mminella.github.io/jsr352-springbatch-and-you/) by [Michael Minella](https://github.com/mminella) - [@michaelminella](http://twitter.com/michaelminella)
 * [Sample scientific talk](https://github.com/pkgw/htmltalk) (on magnetism in small stars) by [Peter Williams](https://github.com/pkgw) — with [pdf.js](https://github.com/mozilla/pdf.js) integration example and a few other customizations
 * [chemistry talk] extensively uses transparent png images with a little css tweak.  https://github.com/ityonemo/acs2013
+* [The Evolution of Cooperation](http://opensourcesoftwarepractice.org/Evolution-Of-Cooperation/#/) by [@luisibanez](https://github.com/luisibanez)
+* [Who Killed Aaron Swartz ?](http://opensourcesoftwarepractice.org/Who-Killed-Aaron-Swartz/#/)  by [@luisibanez](https://github.com/luisibanez)
