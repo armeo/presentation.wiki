@@ -80,3 +80,4 @@ Feel free to edit this page and add your own.
 * [chemistry talk] extensively uses transparent png images with a little css tweak.  https://github.com/ityonemo/acs2013
 * [The Evolution of Cooperation](http://opensourcesoftwarepractice.org/Evolution-Of-Cooperation/#/) by [@luisibanez](https://github.com/luisibanez)
 * [Who Killed Aaron Swartz ?](http://opensourcesoftwarepractice.org/Who-Killed-Aaron-Swartz/#/)  by [@luisibanez](https://github.com/luisibanez)
+* [xtopdf - a Python toolkit for PDF creation](http://slid.es/vasudevram/xtopdf)  by [@vasudevram](https://mobile.twitter.com/vasudevram)
