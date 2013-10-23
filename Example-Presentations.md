@@ -80,3 +80,4 @@ Feel free to edit this page and add your own.
 * [The Evolution of Cooperation](http://opensourcesoftwarepractice.org/Evolution-Of-Cooperation/#/) by [@luisibanez](https://github.com/luisibanez)
 * [Who Killed Aaron Swartz ?](http://opensourcesoftwarepractice.org/Who-Killed-Aaron-Swartz/#/)  by [@luisibanez](https://github.com/luisibanez)
 * [xtopdf - a Python toolkit for PDF creation](http://slid.es/vasudevram/xtopdf)  by [@vasudevram](https://mobile.twitter.com/vasudevram)
+* [Culture and Empire](http://cultureandempire.com/) a full book Revealed by [@hintjens](https://twitter.com/hintjens)
