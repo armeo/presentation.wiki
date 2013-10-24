@@ -81,3 +81,4 @@ Feel free to edit this page and add your own.
 * [Who Killed Aaron Swartz ?](http://opensourcesoftwarepractice.org/Who-Killed-Aaron-Swartz/#/)  by [@luisibanez](https://github.com/luisibanez)
 * [xtopdf - a Python toolkit for PDF creation](http://slid.es/vasudevram/xtopdf)  by [@vasudevram](https://mobile.twitter.com/vasudevram)
 * [Culture and Empire](http://cultureandempire.com/) a full book Revealed by [@hintjens](https://twitter.com/hintjens)
+* [Creatividad - USACH University talk] (http://piezoworks.be/creatividad) by [@Cmaliqueo] (https://twitter.com/cmaliqueo)
