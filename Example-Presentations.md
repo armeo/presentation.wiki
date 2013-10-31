@@ -11,6 +11,7 @@ Feel free to edit this page and add your own.
 * http://www.ideapolisagency.com/ by [@achrafkassioui](http://twitter.com/achrafkassioui)
 * http://lucienfrelin.com/ by [@lucienfrelin](http://twitter.com/lucienfrelin)
 * http://creatorrr.github.com/ThePoet/
+* [Not Your Mother's Web3D: Integrating X3DOM, jQuery and HTML5] (http://math.nist.gov/~SRessler/x3dom/revealjs14/jQueryTut.html#/) by [Sandy Ressler] (http://math.nist.gov/~SRessler/)
 * http://moduscreate.com/ by [@ModusCreate](https://twitter.com/ModusCreate)
 * http://idea.diwank.name/ by [Diwank Singh](http://diwank.name/)
 * [Webapp Development Stack & Tooling](http://dl.dropbox.com/u/39519/talks/jquk-tooling%2Bappstack/index.html) by [Paul Irish](https://github.com/paulirish)
