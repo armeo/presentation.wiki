@@ -83,3 +83,5 @@ Feel free to edit this page and add your own.
 * [xtopdf - a Python toolkit for PDF creation](http://slid.es/vasudevram/xtopdf)  by [@vasudevram](https://mobile.twitter.com/vasudevram)
 * [Culture and Empire](http://cultureandempire.com/) a full book Revealed by [@hintjens](https://twitter.com/hintjens)
 * [Creatividad - USACH University talk] (http://piezoworks.be/creatividad) by [@Cmaliqueo] (https://twitter.com/cmaliqueo)
+* [PHP, frameworks, Yii2] (http://slides.rmcreative.ru/2013/php-frameworks-yii2-en/#/) by [Alexander Makarov] (http://rmcreative.ru/author)
+* [PHP, frameworks, Yii2 - In Persian] (http://yii2.swsco.ir/#/) by [Seyed Sajjad Shahcheragean] (http://shgn.ir)
