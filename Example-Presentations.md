@@ -85,3 +85,4 @@ Feel free to edit this page and add your own.
 * [Creatividad - USACH University talk] (http://piezoworks.be/creatividad) by [@Cmaliqueo] (https://twitter.com/cmaliqueo)
 * [PHP, frameworks, Yii2] (http://slides.rmcreative.ru/2013/php-frameworks-yii2-en/#/) by [Alexander Makarov] (http://rmcreative.ru/author)
 * [PHP, frameworks, Yii2 - In Persian] (http://yii2.swsco.ir/#/) by [Seyed Sajjad Shahcheragean] (http://shgn.ir)
+* [Groovy - Com exemplos] (http://mosampaio.github.io/groovy-workshop) by [@mosampaio]
