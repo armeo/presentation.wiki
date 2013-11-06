@@ -27,6 +27,9 @@ http://htmlcheats.com/reveal-js/reveal-js-tutorial-reveal-js-for-beginners/
 "Reveal.js on Hacker Notes"  
 http://www.thehackernotes.com/hakimel/reveal.js
 
+"Teaching with open source presentation service Reveal.js"
+http://opensource.com/education/13/10/teaching-with-revealjs
+
 #### Third party plugins
 
 Advance through your reveal.js presentation slides by waving in front of your webcam  
