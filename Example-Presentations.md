@@ -1,6 +1,7 @@
 Feel free to edit this page and add your own.
 
 * http://lab.hakim.se/reveal-js/ (original demo)
+* Vyacheslav Egorov's LXJS13 talk about [Javascript micro-benchmark cautions](http://mrale.ph/talks/lxjs2013/#/) & [video](http://www.youtube.com/watch?v=65-RbBwZQdU)
 * [Intro to RubyMotion](http://gantman.github.io/RubyMotion-Intro/) by [Gant Laborde](http://www.iconoclastlabs.com/)
 * [Renault Société] (http://www.societe.co.za) by [Promise Digital] (http://www.promisedigital.co.za)
 * [Try Raspberry Pi](http://imcaspar.github.com/try-respi/) by [@imcaspar](https://github.com/imcaspar)
