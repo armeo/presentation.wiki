@@ -88,3 +88,4 @@ Feel free to edit this page and add your own.
 * [PHP, frameworks, Yii2] (http://slides.rmcreative.ru/2013/php-frameworks-yii2-en/#/) by [Alexander Makarov] (http://rmcreative.ru/author)
 * [PHP, frameworks, Yii2 - In Persian] (http://yii2.swsco.ir/#/) by [Seyed Sajjad Shahcheragean] (http://shgn.ir)
 * [Groovy - Com exemplos] (http://mosampaio.github.io/groovy-workshop) by [@mosampaio](https://github.com/mosampaio)
+* [Mathematics Videos presented as Video-Show] (http://www.echteinfach.tv/videoshow/) by [Echt Einfach TV](http://www.echteinfach.tv/) (implemented loading of youtube iframes only when slide appears)
