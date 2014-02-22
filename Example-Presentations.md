@@ -92,3 +92,4 @@ Feel free to edit this page and add your own.
 * [Mathematics Videos presented in a video box] (http://www.echteinfach.tv/videobox/) by [Echt Einfach TV](http://www.echteinfach.tv/) (implemented loading of youtube iframes only when slide appears)
 * [Bootstrapping Groovy] (http://P7h.github.io/Groovy) by Prashanth Babu ([@P7h](https://github.com/P7h)).
 * [Data visualization for the web with D3.js: So long pie charts](http://ptamarit.com/slides-data-viz-web-d3/) by [Pablo Tamarit](https://github.com/ptamarit) (with [D3 transitions triggered by reveal fragments](http://ptamarit.com/slides-data-viz-web-d3/en/#/example-bind-result))
+* [Introduction to Big Data: Using Hadoop and MapReduce](http://rodxavier.github.io/acm-big-data/#/) by [Rod Xavier Bondoc](https://twitter.com/rodxavier14)
