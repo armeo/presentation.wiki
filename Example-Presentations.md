@@ -5,7 +5,7 @@ Featured:
 * [GitHub Foundations Course](http://training.github.com/materials/slides/github-foundations.html)
 
 Feel free to edit this page and add your own presentations below:
-* Vyacheslav Egorov's LXJS13 talk about [Javascript micro-benchmark cautions](http://mrale.ph/talks/lxjs2013/#/) & [video](http://www.youtube.com/watch?v=65-RbBwZQdU)
+* [Javascript micro-benchmark cautions](http://mrale.ph/talks/lxjs2013/#/) & [video](http://www.youtube.com/watch?v=65-RbBwZQdU) by Vyacheslav Egorov at LXJS13
 * [Introduction to MATLAB](http://www.eui.eu/Personal/Researchers/KPytka/classes/presentation/matlab.html) by [Krzysztof Pytka](http://www.kpytka.eu) and Nicolas Aragon
 * [Intro to RubyMotion](http://gantman.github.io/RubyMotion-Intro/) by [Gant Laborde](http://www.iconoclastlabs.com/)
 * [Renault Société] (http://www.societe.co.za) by [Promise Digital] (http://www.promisedigital.co.za)
