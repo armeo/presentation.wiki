@@ -1,5 +1,5 @@
 Featured:
-* http://lab.hakim.se/reveal-js/ (original demo)
+* http://lab.hakim.se/reveal-js (An introduction to reveal.js)
 * [Visualizing 50 years of The Rolling Stones](http://vizzuality.github.com/rollingstonesmap/) by [@saleiva](http://twitter.com/saleiva)
 * [Functional Programming in 5 Minutes](http://slid.es/gsklee/functional-programming-in-5-minutes) by [@gsklee](http://twitter.com/gsklee)
 * [GitHub Foundations Course](http://training.github.com/materials/slides/github-foundations.html)
