@@ -1,7 +1,9 @@
-Feel free to edit this page and add your own.
-
+Featured:
 * http://lab.hakim.se/reveal-js/ (original demo)
+* [Visualizing 50 years of The Rolling Stones](http://vizzuality.github.com/rollingstonesmap/) by [@saleiva](http://twitter.com/saleiva)
 * [Functional Programming in 5 Minutes](http://slid.es/gsklee/functional-programming-in-5-minutes) by Gias Kay Lee
+
+Feel free to edit this page and add your own presentations below:
 * Vyacheslav Egorov's LXJS13 talk about [Javascript micro-benchmark cautions](http://mrale.ph/talks/lxjs2013/#/) & [video](http://www.youtube.com/watch?v=65-RbBwZQdU)
 * [Introduction to MATLAB](http://www.eui.eu/Personal/Researchers/KPytka/classes/presentation/matlab.html) by [Krzysztof Pytka](http://www.kpytka.eu) and Nicolas Aragon
 * [Intro to RubyMotion](http://gantman.github.io/RubyMotion-Intro/) by [Gant Laborde](http://www.iconoclastlabs.com/)
@@ -13,8 +15,6 @@ Feel free to edit this page and add your own.
 * http://lucienfrelin.com/ by [@lucienfrelin](http://twitter.com/lucienfrelin)
 * http://creatorrr.github.com/ThePoet/
 * [Not Your Mother's Web3D: Integrating X3DOM, jQuery and HTML5] (http://math.nist.gov/~SRessler/x3dom/revealjs14/jQueryTut.html#/) by [Sandy Ressler] (http://math.nist.gov/~SRessler/)
-* http://moduscreate.com/ by [@ModusCreate](https://twitter.com/ModusCreate)
-* http://idea.diwank.name/ by [Diwank Singh](http://diwank.name/)
 * [Webapp Development Stack & Tooling](http://dl.dropbox.com/u/39519/talks/jquk-tooling%2Bappstack/index.html) by [Paul Irish](https://github.com/paulirish)
 * [Lock-free algorithms](http://concurrencykit.org/presentations/lockfree_introduction/) by Samy Al Bahra
 * [Not Your Average Drag and Drop](http://www.thecssninja.com/talks/not_your_average_dnd/) by [Ryan Seddon](https://github.com/ryanseddon)
@@ -52,16 +52,12 @@ Feel free to edit this page and add your own.
 * [Video streaming on the Web](http://arild.github.com/fagdag_aug2012)
 * [Knockout.js for dealing with complex UI](http://arild.github.com/fagdag_nov2012)
 * [Machine Learning Tutorial](http://www.cip.ifi.lmu.de/~nickel/iswc2012-slides/) by [Maximilian Nickel](http://www.cip.ifi.lmu.de/~nickel/)
-* [Visualizing 50 years of The Rolling Stones](http://vizzuality.github.com/rollingstonesmap/) by [@saleiva](http://twitter.com/saleiva)
 * [Introduction to Haskell](http://shuklan.com/haskell/lec01.html) by [Nishant Shukla](http://shuklan.com)
 * [WebGL through Three JS](http://dimroc.github.com/reveal.js-threejs/) by [Dimitri Roche](https://github.com/dimroc)
 * [Bootstrap presentation] (http://hellopixel.net/bootstrap-pres) by [@simo_endre] (http://twitter.com/simo_endre)
-* [Limehat studio site] (http://limehat.ru) by [Stanislav Feldman] (https://github.com/stanislavfeldman)
-* [Amazon Dynamo und Riak (german)](bastinat0r.de/presi) by [bastinat0r](https://github.com/bastinat0r)
 * [D3.js 101: A Technical Intro](http://scottcheng.github.com/d3js-101/) by [Scott Cheng](http://scottcheng.com/)
 * [Resume 'Revealed'](http://david.coullet.info) by [@Joshu42](https://github.com/joshu42)
 * [Presentations for Programmers](http://marcduiker.azurewebsites.net/presentations/presentations%20for%20programmers.html#/) by [@marcduiker](http://twitter.com/@marcduiker)
-* [Org-Reveal: Exports Org-mode text to Reveal.js presentation](http://naga-eda.org/home/yujie/org-reveal/#/) by [Yujie Wen](https://github.com/yjwen)
 * [M-Commerce: O E-Commerce móbil](http://anavallasuiza.com/share/presentations/conecom/) (Galician language) by [Lito](https://github.com/eusonlito)
 * [Portfolio of Ian Spiro](http://ianspiro.com/portfolio/)
 * [Helping Parents and Kids Navigate Addictions and Technology](http://rosslaird.com/presentations/parents/) by [Ross Laird](https://github.com/rosslaird)
@@ -71,14 +67,10 @@ Feel free to edit this page and add your own.
 * [I Didn't Know My Browser Can Do That!](http://blattchat.com/presos/MyBrowserCanDoThat/) by Alan Greenblatt
 * [Big web app? Compile it!](http://kripken.github.io/mloc_emscripten_talk/) by Alon Zakai
 * [Blueseed](http://blueseed.co/presentations/startups.html) - the visa-free startup ship for entrepreneurs, by [Dan Dascalescu](http://dandascalescu.com)
-* [Ideamart ideabash](http://pasindu.us/ideamart) reveal.js + Meny for a social feed on the slides by [Pasindu De Silva ](http://pasindu.us)
 * [AngularJS 1.2 Animation Changes](http://slides.yearofmoo.com/1-2-animations-presentation/index.html) by Matias Niemelä
 * [Using NodeJS to automate build and deploy - BrazilJS 2013](http://bitbonsai.com/braziljs2013) by Mauricio Wolff (@bitbonsai)
 * [JSR-352, Spring Batch, and You - SpringOne2GX 2013](http://mminella.github.io/jsr352-springbatch-and-you/) by [Michael Minella](https://github.com/mminella) - [@michaelminella](http://twitter.com/michaelminella)
-* [Sample scientific talk](https://github.com/pkgw/htmltalk) (on magnetism in small stars) by [Peter Williams](https://github.com/pkgw) — with [pdf.js](https://github.com/mozilla/pdf.js) integration example and a few other customizations
-* [chemistry talk] extensively uses transparent png images with a little css tweak.  https://github.com/ityonemo/acs2013
-* [The Evolution of Cooperation](http://opensourcesoftwarepractice.org/Evolution-Of-Cooperation/#/) by [@luisibanez](https://github.com/luisibanez)
-* [Who Killed Aaron Swartz ?](http://opensourcesoftwarepractice.org/Who-Killed-Aaron-Swartz/#/)  by [@luisibanez](https://github.com/luisibanez)
+* [Sample scientific talk](https://www.cfa.harvard.edu/~pwilliam/htmltalk/#/13) (on magnetism in small stars) by [Peter Williams](https://github.com/pkgw) — with [pdf.js](https://github.com/mozilla/pdf.js) integration example and a few other customizations
 * [xtopdf - a Python toolkit for PDF creation](http://slid.es/vasudevram/xtopdf)  by [@vasudevram](https://mobile.twitter.com/vasudevram)
 * [Culture and Empire](http://cultureandempire.com/) a full book Revealed by [@hintjens](https://twitter.com/hintjens)
 * [Creatividad - USACH University talk] (http://piezoworks.be/creatividad) by [@Cmaliqueo] (https://twitter.com/cmaliqueo)
