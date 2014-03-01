@@ -1,6 +1,7 @@
 Feel free to edit this page and add your own.
 
 * http://lab.hakim.se/reveal-js/ (original demo)
+* [Functional Programming in 5 Minutes](http://slid.es/gsklee/functional-programming-in-5-minutes) by Gias Kay Lee
 * Vyacheslav Egorov's LXJS13 talk about [Javascript micro-benchmark cautions](http://mrale.ph/talks/lxjs2013/#/) & [video](http://www.youtube.com/watch?v=65-RbBwZQdU)
 * [Introduction to MATLAB](http://www.eui.eu/Personal/Researchers/KPytka/classes/presentation/matlab.html) by [Krzysztof Pytka](http://www.kpytka.eu) and Nicolas Aragon
 * [Intro to RubyMotion](http://gantman.github.io/RubyMotion-Intro/) by [Gant Laborde](http://www.iconoclastlabs.com/)
@@ -8,8 +9,6 @@ Feel free to edit this page and add your own.
 * [Try Raspberry Pi](http://imcaspar.github.com/try-respi/) by [@imcaspar](https://github.com/imcaspar)
 * [Raspberry Pi - Web Server With Python ](http://opensourcesoftwarepractice.org/Raspberry-Pi-Web-Server-With-Python/) by [@luisibanez](https://github.com/luisibanez)
 * http://zendev.com.br/apresentacao/ by [@edbizarro](https://github.com/edbizarro)
-* http://zackdesario.com/  my portfolio site with this awesome slideshow
-* https://www.wello.com/how-it-works/ by [@elgcreative](http://twitter.com/elgcreative)
 * http://www.ideapolisagency.com/ by [@achrafkassioui](http://twitter.com/achrafkassioui)
 * http://lucienfrelin.com/ by [@lucienfrelin](http://twitter.com/lucienfrelin)
 * http://creatorrr.github.com/ThePoet/
@@ -32,13 +31,10 @@ Feel free to edit this page and add your own.
 * [How To Cope With Graphical Challenges Using Latest Web Technologies](http://alexw.me/playground/slideshows/w3c_netcraft/) by [Alex Wolkov](https://github.com/altryne)
 * [Going Deeper with jQuery Mobile](http://andymatthews.net/downloads/presentations/going-deeper-with-jquery-mobile/) by [Andy Matthews](https://github.com/commadelimited)
 * [Studio Nord](http://studionord.org)
-* [Herrljunga Cider](http://herrljungacider.se/uk/campaign/)
 * [PhoneGap Pain Points](http://phonegap-pain-points.appspot.com/) by [Pamela Fox](https://github.com/pamelafox)
 * [Using HTML5 To Power Your Game Production](http://www.blitzgamesstudios.com/blitztech/html5-presentation) by Richard Hackett
 * [UX Training](http://talks.edmoremoyo.com/slides/UX/) by [Edmore Moyo](http://edmoremoyo.com/)
 * [Git Introduction](http://git-intro.redhoterlang.org/) by [etnt](https://github.com/etnt)
-* [Git Introduction - Part I](http://opensourcesoftwarepractice.org/Git-Introduction-Part-I) by [@luisibanez](https://github.com/luisibanez)
-* [Git Introduction - Part II](http://opensourcesoftwarepractice.org/Git-Introduction-Part-II) by [@luisibanez](https://github.com/luisibanez)
 * [Ocean Geodesign Using Real-Time Web Technologies](http://mcclintock-lab.github.com/esri-uc-presentation-2012/#/)
 * [Presentation for a new Streetsoccer urban game (in French)] (http://www.photonautes-associes.fr/streetsoccer/siteV2/) by [Bruno auvergne](https://twitter.com/Photonautes)
 * [Design For Programmers](http://www.adidahiya.com/design.html)
