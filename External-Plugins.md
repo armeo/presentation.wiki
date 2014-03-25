@@ -1,7 +1,7 @@
 A list of external plugins reveal.js plugins. External meaning they don't live inside of the reveal.js repository.
 
 
-Remote control from another browser tab or device  
+Control reveal.js remotely from another browser tab or device  
 https://github.com/ysmood/notell
 
 Advance through your reveal.js presentation slides by waving in front of your webcam  
