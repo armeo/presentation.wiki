@@ -1,4 +1,4 @@
-A list of external plugins reveal.js plugins. External meaning they don't live inside of the reveal.js repository.
+A list of external reveal.js plugins. External meaning they don't live inside of the reveal.js repository.
 
 
 Control reveal.js remotely from another browser tab or device  
