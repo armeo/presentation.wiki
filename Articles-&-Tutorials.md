@@ -1,5 +1,3 @@
-#### Articles about and Tutorials 
-
 An in-depth video walkthrough of reveal.js on lynda.com  
 http://www.lynda.com/CSS-tutorials/Online-Presentations-revealjs/137904-2.html
 
@@ -29,11 +27,3 @@ http://www.thehackernotes.com/hakimel/reveal.js
 
 "Teaching with open source presentation service Reveal.js"  
 http://opensource.com/education/13/10/teaching-with-revealjs
-
-#### Third party plugins
-
-Advance through your reveal.js presentation slides by waving in front of your webcam  
-https://github.com/functino/reveal.js-wave-plugin ([Demo](http://functino.github.com/reveal.js-wave-plugin/))  
-
-Use your gamepad as a remote to advance through your slides  
-https://github.com/functino/reveal.js-gamepad-plugin
