@@ -1,3 +1,5 @@
+Explore more than 120,000 presentations on [Slides](http://slid.es) – the online editor and hosting platform for reveal.js http://slid.es/explore
+
 Featured:
 * http://lab.hakim.se/reveal-js (An introduction to reveal.js)
 * [Visualizing 50 years of The Rolling Stones](http://vizzuality.github.com/rollingstonesmap/) by [@saleiva](http://twitter.com/saleiva)
