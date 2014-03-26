@@ -10,5 +10,5 @@ https://github.com/functino/reveal.js-wave-plugin ([Demo](http://functino.github
 Use your gamepad as a remote to advance through your slides  
 https://github.com/functino/reveal.js-gamepad-plugin
 
-Tagcloud generator
+Tagcloud generator  
 https://github.com/sebhildebrandt/reveal.js-tagcloud-plugin
