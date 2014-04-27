@@ -88,3 +88,6 @@ Feel free to edit this page and add your own presentations below:
 * [Instalación y arranque de la máquina virtual de Tegnix](http://www.ciges.net/revealjs_demo) by [@Ciges](http://www.ciges.net). In Spanish, first lesson of a course for a IT School and Consultancy called [Tegnix](http://www.tegnix.com/)
 * [OpenStreetMap for developers](http://cortesimone.github.io/slide-opengeodata-roma-2014/) by [Simone Cortesi](http://cortesi.com). In English, aimed at GIS professionals interested in the OSM world.
 * [Reduction of continuous SO(2) symmetry of spatially extended systems](http://www.cns.gatech.edu/~burak/talks/slice/) by [Nazmi Burak Budanur](http://www.cns.gatech.edu/~burak/). A scientific presentation with rotatable 3D figures generated using Pre3d.
+* [Information Technology Project experience] 
+  (http://slides.com/rasendrankirushan/project-experience-itp-2013) by Rasendran Kirushan
+  
