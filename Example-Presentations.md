@@ -90,4 +90,5 @@ Feel free to edit this page and add your own presentations below:
 * [Reduction of continuous SO(2) symmetry of spatially extended systems](http://www.cns.gatech.edu/~burak/talks/slice/) by [Nazmi Burak Budanur](http://www.cns.gatech.edu/~burak/). A scientific presentation with rotatable 3D figures generated using Pre3d.
 * [Information Technology Project experience] 
   (http://slides.com/rasendrankirushan/project-experience-itp-2013) by Rasendran Kirushan
+* [Event Store JVM client](http://t3hnar.github.io/eventstore-jvm-client-slides) by Yaroslav Klymko
   
