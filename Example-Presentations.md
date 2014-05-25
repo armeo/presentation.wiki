@@ -91,4 +91,5 @@ Feel free to edit this page and add your own presentations below:
 * [Information Technology Project experience] 
   (http://slides.com/rasendrankirushan/project-experience-itp-2013) by Rasendran Kirushan
 * [Event Store JVM client](http://t3hnar.github.io/eventstore-jvm-client-slides) by [Yaroslav Klymko](https://github.com/t3hnar)
+* [Introduction to MQTT protocol](http://amorenoc.github.io/mqtt-slides) by Alexandre Moreno
   
