@@ -98,4 +98,4 @@ Feel free to edit this page and add your own presentations below:
 ](http://ourworldindata.org/roser/presentation/online/ImprovingHealthAroundTheWorld/ImprovingHealthAroundTheWorld.html#/title-slide) 
  * [The Visual History of the Rise of Political Freedom and Decrease in Violence](http://ourworldindata.org/roser/presentation/online/RiseOfPoliticalFreedomAndTheDecreaseOfViolence/RiseOfPoliticalFreedomAndTheDecreaseOfViolence.html#/title-slide)
  * [The Visual History of Decreasing World Hunger and Improving Food Provision](http://ourworldindata.org/roser/presentation/online/DecreasingWorldHungerandImprovingFoodProvision/DecreasingWorldHungerandImprovingFoodProvision.html#/title-slide)
- * [A very brief introduction to proteins](http://softsimu.net/Talks/proteins-brief.html) by Mikko Karttunen
+* [A very brief introduction to proteins](http://softsimu.net/Talks/proteins-brief.html) by Mikko Karttunen
