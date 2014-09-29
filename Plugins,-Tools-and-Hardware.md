@@ -14,6 +14,9 @@ https://github.com/functino/reveal.js-gamepad-plugin
 Tagcloud generator  
 https://github.com/sebhildebrandt/reveal.js-tagcloud-plugin
 
+Custom theme per slide using data-theme
+https://gist.github.com/jbrown123/9445384733c9f289d6e8
+
 ## Tools
 Useful tools for working with reveal.js.
 
