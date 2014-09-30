@@ -15,7 +15,7 @@ Tagcloud generator
 https://github.com/sebhildebrandt/reveal.js-tagcloud-plugin
 
 Custom theme per slide using data-theme
-https://gist.github.com/jbrown123/9445384733c9f289d6e8
+<script src="https://gist.github.com/jbrown123/9445384733c9f289d6e8.js"></script>
 
 ## Tools
 Useful tools for working with reveal.js.
