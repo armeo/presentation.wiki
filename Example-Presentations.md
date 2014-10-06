@@ -102,3 +102,4 @@ Feel free to edit this page and add your own presentations below:
 * [The Best Page on Facebook Ever!](http://www.ilovetrolls.org/2014/03/Best-Facebook-Page-Ever.html) by Shrenuj Parekh
 * [AngularJS Directives](http://rgksugan.github.io/angular-directives-presentation/) by [Sugan](https://twitter.com/rgksugan)
 * [Startup Weekend Sherbrooke presentation (in French)](https://dl.dropboxusercontent.com/u/71890593/SWS_presentation/index.html) by [Vincent](https://twitter.com/vincent_gagnon5)
+* [Front-End H8#ff0000;!!1](http://galjot.si/talks/front-end-h8%23f00/#/) by [Robert Sedovšek](https://twitter.com/sedovsek)
