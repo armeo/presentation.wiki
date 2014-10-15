@@ -8,6 +8,7 @@ Featured:
 * [Mass of Planets | Explore the solar system with hand gestures](http://lightning.fm/massofplanets/)
 
 Feel free to edit this page and add your own presentations below:
+* [Le tutoriel OpenSCAD du Fablab de Lannion](http://fablab-lannion.org/wp-content/tutos/openscad/)
 * [Cutting-edge CSS features for Graphics - CSS Blend Modes, CSS Masking and CSS Shapes](http://razvancaliman.com/fowd-london-2014)
 * [Dutch Children platform](http://www.jessebakels.nl/presentatie/) by [Jesse Bakels](http://www.jessebakels.nl)
 * [Javascript micro-benchmark cautions](http://mrale.ph/talks/lxjs2013/#/) & [video](http://www.youtube.com/watch?v=65-RbBwZQdU) by Vyacheslav Egorov at LXJS13
