@@ -8,6 +8,8 @@ Featured:
 * [Mass of Planets | Explore the solar system with hand gestures](http://lightning.fm/massofplanets/)
 
 Feel free to edit this page and add your own presentations below:
+* [Betting the Company on a Graph Database](http://aseemk.com/talks/neo4j-lessons-learned) by [@aseemk](https://github.com/aseemk)
+* [You Don't Know Beans About CoffeeScript](http://aseemk.com/talks/intro-to-coffeescript) by [@aseemk](https://github.com/aseemk)
 * [Vert.x - An event-driven polyglot VM!](http://siddii.github.io/STLJS_10-16-2014/) by [@siddii](https://github.com/siddii)
 * [Le tutoriel OpenSCAD du Fablab de Lannion](http://fablab-lannion.org/wp-content/tutos/openscad/)
 * [Cutting-edge CSS features for Graphics - CSS Blend Modes, CSS Masking and CSS Shapes](http://razvancaliman.com/fowd-london-2014)
