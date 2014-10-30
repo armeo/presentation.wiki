@@ -109,3 +109,4 @@ Feel free to edit this page and add your own presentations below:
 * [Front-End H8#ff0000;!!1](http://galjot.si/talks/front-end-h8%23f00/#/) by [Robert Sedovšek](https://twitter.com/sedovsek)
 * [Django Basics](http://slides.com/viveksoundrapandi/django-basics) by [Vivek S](https://twitter.com/vvivekss)
 * [Parameter-free and Multigrid Convergent Digital Curvature Estimators](http://liris.cnrs.fr/jeremy.levallois/Papers/DGCI2014/Slides) by [@jlevallois](https://github.com/jlevallois)
+* [Paul's Launchpad - Portfolio of a Web Developer](http://www.pazellmer.com) by [pazell981](https://github.com/pazell981)
