@@ -110,3 +110,4 @@ Feel free to edit this page and add your own presentations below:
 * [Django Basics](http://slides.com/viveksoundrapandi/django-basics) by [Vivek S](https://twitter.com/vvivekss)
 * [Parameter-free and Multigrid Convergent Digital Curvature Estimators](http://liris.cnrs.fr/jeremy.levallois/Papers/DGCI2014/Slides) by [@jlevallois](https://github.com/jlevallois)
 * [Paul's Launchpad - Portfolio of a Web Developer](http://www.pazellmer.com) by [pazell981](https://github.com/pazell981)
+* [Web Application Security in a nutshell](http://webappsec-nutshell.kimminich.de/) by [bkimminich](https://github.com/bkimminich)
