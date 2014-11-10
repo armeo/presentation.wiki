@@ -4,9 +4,6 @@ http://www.lynda.com/CSS-tutorials/Online-Presentations-revealjs/137904-2.html
 "Template for reveal.js presentations using Sinatra web framework"  
 https://github.com/nicolasiensen/reveal.js-sinatra
 
-"Add Edge Animate Compositions to Reveal.js"  
-http://blog.terrenceryan.com/add-edge-animate-compositions-to-reveal-js/
-
 "Adding mouse click navigation to Reveal.js"  
 http://www.raymondcamden.com/index.cfm/2012/10/20/Adding-mouse-click-navigation-to-revealjs
 
