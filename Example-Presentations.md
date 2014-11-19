@@ -112,3 +112,4 @@ Feel free to edit this page and add your own presentations below:
 * [Paul's Launchpad - Portfolio of a Web Developer](http://www.pazellmer.com) by [pazell981](https://github.com/pazell981)
 * [Web Application Security in a nutshell](http://webappsec-nutshell.kimminich.de/) by [bkimminich](https://github.com/bkimminich)
 * [Simple Portfolio Example](http://vladimirmorin.info/) by [Vladimir Morin](https://github.com/VladimirMorin)
+* [OpenStack Swift Intro](http://ddxgz.github.io/slides/swift.html) by [Cong Peng](https://github.com/ddxgz)
