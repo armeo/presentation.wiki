@@ -1,4 +1,4 @@
-Explore more than 120,000 presentations on [Slides](http://slid.es) – the online editor and hosting platform for reveal.js http://slid.es/explore
+Explore more than 250,000 presentations on [Slides](http://slides.com) – the online editor and hosting platform for reveal.js http://slid.es/explore
 
 Featured:
 * http://lab.hakim.se/reveal-js (An introduction to reveal.js)
