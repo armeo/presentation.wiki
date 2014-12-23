@@ -32,3 +32,11 @@ Works well with Chrome. Linux Mint and Ubuntu-compatible. Features:
 - Slide forward, Slide back  
 - Expose Mode (ESC)  
 - Darken the Screen  
+
+**MINIX NEO M1 2.4GHz Six-axis Air Mouse w/ Gyro ([DealExtreme](http://www.dx.com/p/minix-neo-m1-2-4ghz-six-axis-air-mouse-w-gyro-black-322309))**
+
+Should just work as an USB mouse/keyboard. Tested on Linux.
+- All 4 directional keys (left/right/up/down) and 'enter' (OK)
+- Mouse pointer, mouse left-click (but conveniently disabled when using the directional keys)
+- No ESC (expose mode) or darken-screen
+- Nice small USB dongle
