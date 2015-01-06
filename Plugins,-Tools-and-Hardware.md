@@ -1,7 +1,7 @@
 ## Plugins
 A list of external reveal.js plugins. External meaning they don't live inside of the reveal.js repository.
 
-Command-line tool for converting decks to PDF
+Command-line tool for converting decks to PDF  
 https://github.com/melix/deck2pdf
 
 Control reveal.js remotely from another browser tab or device  
