@@ -16,10 +16,10 @@ https://github.com/functino/reveal.js-gamepad-plugin
 Tagcloud generator  
 https://github.com/sebhildebrandt/reveal.js-tagcloud-plugin
 
-Custom theme per slide using data-theme
+Custom theme per slide using data-theme  
 https://gist.github.com/jbrown123/9445384733c9f289d6e8
 
-Make fragments appear in an order of your choosing while giving the presentation
+Make fragments appear in an order of your choosing while giving the presentation  
 https://github.com/Sonaryr/reveal.js-otf-fragment-order
 
 ## Tools
