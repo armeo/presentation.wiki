@@ -115,4 +115,4 @@ Feel free to edit this page and add your own presentations below:
 * [OpenStack Swift Intro](http://ddxgz.github.io/slides/swift.html) by [Cong Peng](https://github.com/ddxgz)
 * [Exploring the GitHub Service Universe](http://github-service-universe.kimminich.de/) by [@bkimminich](https://github.com/bkimminich)
 * [Juice Shop - An intentionally insecure Javascript Web Application](http://bkimminich.github.io/juice-shop/) by [@bkimminich](https://github.com/bkimminich)
-* [40 great Jenkins plugins in 40 minutes](http://mcupak.github.io/jenkins-plugins-talk/) by [@mcupak](https://github.com/mcupak)
+* [40 great Jenkins plugins in 40 minutes](http://mcupak.github.io/jenkins-plugins-talk/) at [DevConf.cz](http://devconf.cz/) by [@mcupak](https://github.com/mcupak)
