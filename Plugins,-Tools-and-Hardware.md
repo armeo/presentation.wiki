@@ -27,6 +27,7 @@ Useful tools for working with reveal.js.
 
 - [slides.com](http://slides.com) Visual editor for reveal.js, create presentations without knowing how to code.
 - [runnable.com](http://runnable.com/U51EjgiOZqRA3HoV/basic-reveal-js-example-for-node-javascript-and-presentations) Live editable example of the source code.
+- [prez](https://github.com/lmtm/prez) Generate Reveal.js slideshows from a set of markdowns.
 
 ## Hardware
 
