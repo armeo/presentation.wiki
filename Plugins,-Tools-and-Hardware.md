@@ -25,7 +25,7 @@ https://gist.github.com/jbrown123/9445384733c9f289d6e8
 Make fragments appear in an order of your choosing while giving the presentation  
 https://github.com/Sonaryr/reveal.js-otf-fragment-order
 
-Math rendering with KaTeX (instead of MathJax) 
+Math rendering with KaTeX (instead of MathJax)  
 https://github.com/j13z/reveal.js-math-katex-plugin
 
 ## Tools
