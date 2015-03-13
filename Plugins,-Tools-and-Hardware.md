@@ -1,11 +1,8 @@
 ## Plugins
 A list of external reveal.js plugins. External meaning they don't live inside of the reveal.js repository.
 
-A plugin for easy audio playback and recording<br>
+A plugin for easy audio playback and recording  
 https://github.com/rajgoel/reveal.js/tree/audio-slideshow/plugin/audio-slideshow ([Demo](http://courses.telematique.eu/audio-slideshow/))
-
-Command-line tool for converting decks to PDF  
-https://github.com/melix/deck2pdf
 
 Control reveal.js remotely from another browser tab or device  
 https://github.com/ysmood/notell
@@ -34,6 +31,7 @@ Useful tools for working with reveal.js.
 - [slides.com](http://slides.com) Visual editor for reveal.js, create presentations without knowing how to code.
 - [runnable.com](http://runnable.com/U51EjgiOZqRA3HoV/basic-reveal-js-example-for-node-javascript-and-presentations) Live editable example of the source code.
 - [prez](https://github.com/lmtm/prez) Generate Reveal.js slideshows from a set of markdowns.
+- [deck2pdf](https://github.com/melix/deck2pdf) Command-line tool for converting decks to PDF
 
 ## Hardware
 
