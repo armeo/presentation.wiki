@@ -25,6 +25,9 @@ https://github.com/Sonaryr/reveal.js-otf-fragment-order
 Formula rendering with KaTeX (instead of MathJax)  
 https://github.com/j13z/reveal.js-math-katex-plugin
 
+Focus on specific lines of code blocks  
+https://github.com/d10/reveal-code-focus
+
 ## Tools
 Useful tools for working with reveal.js.
 
