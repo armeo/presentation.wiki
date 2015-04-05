@@ -28,6 +28,9 @@ https://github.com/j13z/reveal.js-math-katex-plugin
 Focus on specific lines of code blocks  
 https://github.com/d10/reveal-code-focus
 
+Jump between slides by typing the number followed by enter
+https://github.com/SethosII/reveal.js-jump-plugin
+
 ## Tools
 Useful tools for working with reveal.js.
 
