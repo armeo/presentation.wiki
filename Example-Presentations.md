@@ -121,3 +121,4 @@ Feel free to edit this page and add your own presentations below:
 * [40 great Jenkins plugins in 40 minutes](http://mcupak.github.io/jenkins-plugins-talk/) at [DevConf.cz](http://devconf.cz/) by [@mcupak](https://github.com/mcupak)
 * [Same Content on every page - e.g. Header/Footer](https://github.com/hakimel/reveal.js/issues/806#issuecomment-82295260)
 * [PhD Defense](http://ahmad.shahwan.pw/phd/defense/) by [Ahmad Shahwan](https://github.com/ahmadshahwan)
+* [Dev-Op Portfolio](https://www.jeroened.be) by [JeroenED](https://www.jeroened.be)
