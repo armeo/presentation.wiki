@@ -31,6 +31,9 @@ https://github.com/d10/reveal-code-focus
 Jump between slides by typing the number followed by enter  
 https://github.com/SethosII/reveal.js-jump-plugin
 
+Navigate slides with your [Leap Motion](https://www.leapmotion.com/) controller with an added "laser pointer" bonus
+https://github.com/gneatgeek/reveal.js-leap-motion
+
 ## Tools
 Useful tools for working with reveal.js.
 
