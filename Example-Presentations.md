@@ -7,6 +7,7 @@ Featured:
 * [Mass of Planets | Explore the solar system with hand gestures](http://lightning.fm/massofplanets/)
 
 Feel free to edit this page and add your own presentations below:
+* [Presentador- automatically creates presentations](http://presentr.tk/)
 * [Custom Lint rules - Improve your code quality with dedicated conventions](http://a11n.github.io/lint-workshop-slides/) by [André Diermann](https://github.com/a11n) at [Droidcon Berlin 2015](http://droidcon.de)
 * [Fine Balance Technical Services - Digital Portfolio](http://dev.waybackhome.ca) by [@markriser](https://github.com/markriser/reveal.js/tree/mark-riser)
 * [Audio slideshows with Reveal.js](http://courses.telematique.eu/audio-slideshow/) by [@rajgoel](https://github.com/rajgoel/reveal.js/tree/audio-slideshow/plugin/audio-slideshow)
