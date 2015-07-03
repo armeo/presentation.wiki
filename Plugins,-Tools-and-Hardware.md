@@ -34,6 +34,9 @@ https://github.com/SethosII/reveal.js-jump-plugin
 Navigate slides with your [Leap Motion](https://www.leapmotion.com/) controller with an added "laser pointer" bonus
 https://github.com/gneatgeek/reveal.js-leap-motion
 
+Live css editing in code blocks.  
+https://github.com/soluml/reveal-css-snippet
+
 ## Tools
 Useful tools for working with reveal.js.
 
