@@ -4,6 +4,9 @@ A list of external reveal.js plugins. External meaning they don't live inside of
 A plugin for easy audio playback and recording  
 https://github.com/rajgoel/reveal.js/tree/audio-slideshow/plugin/audio-slideshow ([Demo](http://courses.telematique.eu/audio-slideshow/))
 
+A plugin for animated svg
+https://github.com/rajgoel/reveal.js/tree/animate/plugin/animate ([Demo](http://courses.telematique.eu/reveal.js-animate/index.html#/20))
+
 Control reveal.js remotely from another browser tab or device  
 https://github.com/ysmood/notell
 
