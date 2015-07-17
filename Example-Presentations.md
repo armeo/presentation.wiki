@@ -124,5 +124,5 @@ Feel free to edit this page and add your own presentations below:
 * [PhD Defense](http://ahmad.shahwan.pw/phd/defense/) by [Ahmad Shahwan](https://github.com/ahmadshahwan)
 * [Dev-Op Portfolio](https://www.jeroened.be) by [JeroenED](https://www.jeroened.be)
 * [RNA Genotype-phenotype maps](http://calugo.github.io/brusselspres) by [Carlos A Lugo](http://calugo.github.io)
-* [medias en partage](http://mediasenpartage.com) by [Louchoff](https://github.com/louchoff)
+* [Médias en partage](http://mediasenpartage.com) by [Louchoff](https://github.com/louchoff)
 
