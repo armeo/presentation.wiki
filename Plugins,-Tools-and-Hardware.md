@@ -1,6 +1,9 @@
 ## Plugins
 A list of external reveal.js plugins. External meaning they don't live inside of the reveal.js repository.
 
+A slideout menu to quickly jump to any slide by title. Also optionally change the theme and set the default transition.
+https://github.com/denehyg/reveal.js-menu
+
 A plugin for easy audio playback and recording  
 https://github.com/rajgoel/reveal.js/tree/audio-slideshow/plugin/audio-slideshow ([Demo](http://courses.telematique.eu/audio-slideshow/))
 
