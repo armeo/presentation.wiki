@@ -127,3 +127,4 @@ Feel free to edit this page and add your own presentations below:
 * [Médias en partage](http://mediasenpartage.com) by [Louchoff](https://github.com/louchoff)
 * [What is content marketing?](https://freely.net/what-is-content-marketing/) by Freely 
 * [MCTS in Fable Legends](http://gwaredd.github.io/nuclai_mcts/) by [Gwaredd](https://github.com/gwaredd)
+* [How to use an Amiga in 2015](https://amiga.sebastian-bergmann.de/evoke2015/) by [Sebastian Bergmann](https://sebastian-bergmann.de/)
