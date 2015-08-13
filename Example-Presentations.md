@@ -128,3 +128,5 @@ Feel free to edit this page and add your own presentations below:
 * [What is content marketing?](https://freely.net/what-is-content-marketing/) by Freely 
 * [MCTS in Fable Legends](http://gwaredd.github.io/nuclai_mcts/) by [Gwaredd](https://github.com/gwaredd)
 * [How to use an Amiga in 2015](https://amiga.sebastian-bergmann.de/evoke2015/) by [Sebastian Bergmann](https://sebastian-bergmann.de/)
+* [Neural Nets Demystified -- PDX Data Science May 2015](http://hobsonlane.com/talks/Neural-Nets-Demystified.html) by [Hobson Lane](http://totalgood.com)
+* [Data Science Talks](http://hobsonlane.com/talks/) by [Hobson Lane](http://hobsonlane.com)
