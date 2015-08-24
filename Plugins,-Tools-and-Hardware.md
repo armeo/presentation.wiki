@@ -43,6 +43,12 @@ https://github.com/gneatgeek/reveal.js-leap-motion
 Live css editing in code blocks.  
 https://github.com/soluml/reveal-css-snippet
 
+LaTeX Beamer-like progress indicator according to table of contents.  
+https://github.com/e-gor/Reveal.js-TOC-Progress ([Demo](https://e-gor.github.io/Reveal.js-TOC-Progress/demo))
+
+Footer showing title of presentation.  
+https://github.com/e-gor/Reveal.js-Title-Footer ([Demo](https://e-gor.github.io/Reveal.js-Title-Footer/demo))
+
 ## Tools
 Useful tools for working with reveal.js.
 
