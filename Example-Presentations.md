@@ -131,3 +131,4 @@ Feel free to edit this page and add your own presentations below:
 * [Neural Nets Demystified -- PDX Data Science May 2015](http://hobsonlane.com/talks/Neural-Nets-Demystified.html) by [Hobson Lane](http://totalgood.com)
 * [Data Science Talks](http://hobsonlane.com/talks/) by [Hobson Lane](http://hobsonlane.com)
 * [University of Leeds Library Quickstart](http://library.leeds.ac.uk/quickstart) by [Paul Cave Anna Dean and the eLearning Team, University of Leeds Library](http://www.leeds.ac.uk/vle/contact/)
+* [Getting started with IPv6](https://a.bun.ch/of/slides/ipv6-basics/) by [Urs Roesch](https://github.com/uroesch)
