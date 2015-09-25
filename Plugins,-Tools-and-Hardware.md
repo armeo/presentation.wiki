@@ -49,6 +49,10 @@ https://github.com/e-gor/Reveal.js-TOC-Progress ([Demo](https://e-gor.github.io/
 Footer showing title of presentation.  
 https://github.com/e-gor/Reveal.js-Title-Footer ([Demo](https://e-gor.github.io/Reveal.js-Title-Footer/demo))
 
+Chartjs integration.  
+https://github.com/dvenkatsagar/reveal-chart
+([Demo](http://dvenkatsagar.bitbucket.org/prez/reveal-chart))
+
 ## Tools
 Useful tools for working with reveal.js.
 
