@@ -50,7 +50,7 @@ Footer showing title of presentation.
 https://github.com/e-gor/Reveal.js-Title-Footer ([Demo](https://e-gor.github.io/Reveal.js-Title-Footer/demo))
 
 Chartjs integration.  
-https://github.com/dvenkatsagar/reveal-chart
+https://gitlab.com/dvenkatsagar/reveal-chart
 ([Demo](http://dvenkatsagar.bitbucket.org/prez/reveal-chart))
 
 ## Tools
