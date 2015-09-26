@@ -51,7 +51,7 @@ https://github.com/e-gor/Reveal.js-Title-Footer ([Demo](https://e-gor.github.io/
 
 Chartjs integration.  
 https://gitlab.com/dvenkatsagar/reveal-chart
-([Demo](http://dvenkatsagar.bitbucket.org/prez/reveal-chart))
+([Demo](https://dvenkatsagar.github.io/prez/reveal-chart/))
 
 ## Tools
 Useful tools for working with reveal.js.
