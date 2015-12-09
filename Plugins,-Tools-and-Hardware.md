@@ -53,6 +53,9 @@ Chartjs integration.
 https://gitlab.com/dvenkatsagar/reveal-chart
 ([Demo](https://dvenkatsagar.github.io/prez/reveal-chart.html))
 
+Load external files (HTML).
+https://github.com/calevans/external
+
 ## Tools
 Useful tools for working with reveal.js.
 
