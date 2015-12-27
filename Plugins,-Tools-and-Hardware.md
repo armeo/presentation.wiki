@@ -56,6 +56,9 @@ https://gitlab.com/dvenkatsagar/reveal-chart
 Load external files (HTML).
 https://github.com/calevans/external
 
+Editor for code demonstrations
+https://github.com/ctangel/RevealEditor
+
 ## Tools
 Useful tools for working with reveal.js.
 
