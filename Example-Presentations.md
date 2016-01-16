@@ -136,4 +136,4 @@ Feel free to edit this page and add your own presentations below:
 * [Getting started with IPv6](https://a.bun.ch/of/slides/ipv6-basics/) by [Urs Roesch](https://github.com/uroesch)
 * [Music in the browser](https://bitbucket.org/pan100/foredrag-musikk-i-browseren/) by [Per-Øivin Andersen](https://bitbucket.org/pan100/)
 * [A (short) introduction to graphdb: Tinkerpop family and OrientDB](https://raymanrt.github.io/graphdbs4jug) by [Riccardo Tasso](https://twitter.com/riccardotasso)
-* [Reactive, event-driven applications on the JVM with Vert.x](http://edegier.nl/presentations/vertx-intro) by [Erwin de Gier](http://edegier.nl)
+* [Reactive, event-driven applications on the JVM with Vert.x](http://edegier.nl/presentations/vertx-introduction) by [Erwin de Gier](http://edegier.nl)
