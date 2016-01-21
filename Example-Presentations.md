@@ -49,7 +49,7 @@ Feel free to edit this page and add your own presentations below:
 * [Studio Nord](http://studionord.org)
 * [PhoneGap Pain Points](http://phonegap-pain-points.appspot.com/) by [Pamela Fox](https://github.com/pamelafox)
 * [UX Training](http://talks.edmoremoyo.com/slides/UX/) by [Edmore Moyo](http://edmoremoyo.com/)
-* [Git Introduction](http://git-intro.redhoterlang.org/) by [etnt](https://github.com/etnt)
+
 * [Ocean Geodesign Using Real-Time Web Technologies](http://mcclintock-lab.github.com/esri-uc-presentation-2012/#/)
 * [Presentation for a new Streetsoccer urban game (in French)] (http://www.photonautes-associes.fr/streetsoccer/siteV2/) by [Bruno auvergne](https://twitter.com/Photonautes)
 * [Design For Programmers](http://www.adidahiya.com/design.html)
