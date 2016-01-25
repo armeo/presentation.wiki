@@ -137,3 +137,4 @@ Feel free to edit this page and add your own presentations below:
 * [A (short) introduction to graphdb: Tinkerpop family and OrientDB](https://raymanrt.github.io/graphdbs4jug) by [Riccardo Tasso](https://twitter.com/riccardotasso)
 * [Reactive, event-driven applications on the JVM with Vert.x](http://edegier.nl/presentations/vertx-intro) by [Erwin de Gier](http://edegier.nl)
 * [Ball theme template for reveal.js](https://github.com/luckylooke/revealjsBallTheme) by [Luckylooke](https://github.com/luckylooke)
+* [Field Hockey 2015 Rule Changes](http://www.sportplan.net/drills/Hockey/present/rules/) by [Sportplan](http://www.sportplan.net)
