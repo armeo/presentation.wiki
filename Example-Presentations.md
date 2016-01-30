@@ -138,4 +138,4 @@ Feel free to edit this page and add your own presentations below:
 * [Reactive, event-driven applications on the JVM with Vert.x](http://edegier.nl/presentations/vertx-intro) by [Erwin de Gier](http://edegier.nl)
 * [Ball theme template for reveal.js](https://github.com/luckylooke/revealjsBallTheme) by [Luckylooke](https://github.com/luckylooke)
 * [Field Hockey 2015 Rule Changes](http://www.sportplan.net/drills/Hockey/present/rules/) by [Sportplan](http://www.sportplan.net)
-* [Portfolio of Sachin Bansal](http://reveal.sachinbansal.me)
+* [Portfolio of Sachin Bansal](http://reveal.sachinbansal.me) by [@sachinb94](https://github.com/sachinb94)
