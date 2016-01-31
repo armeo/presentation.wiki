@@ -61,6 +61,9 @@ https://github.com/calevans/external
 Editor for code demonstrations.
 https://github.com/ctangel/RevealEditor
 
+Google Analytics tracking for Reveal.js presentations.
+https://github.com/stevegrunwell/reveal-ga
+
 ## Tools
 Useful tools for working with reveal.js.
 
