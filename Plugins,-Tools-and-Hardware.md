@@ -80,6 +80,10 @@ Useful tools for working with reveal.js.
 
 ## Hardware
 
+**Satechi SP-800 ([Amazon](http://www.amazon.com/Satechi-Smart-Pointer-Wireless-Presenter-Function/dp/B005LJMR8S))**
+
+7 keys plus laser: [[Linux udev keys binding]]
+
 **Equip Wireless Notebook Presenter 4-in-1 ([Amazon](http://www.amazon.com/Equip-Wireless-Notebook-Presenter-2-4GHz/dp/B000L376YE))**
 
 Works well with Chrome. Linux Mint and Ubuntu-compatible. Features:  
