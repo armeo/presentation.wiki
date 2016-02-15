@@ -29,15 +29,15 @@ As root, create a file `/etc/udev/hwdb.d/61-smart-pointer.hwdb` and put in it so
 
     ### Smart pointer UP4-SP-800 binding example ###
     evdev:input:b0003v0EF5p3014*
-      KEYBOARD_KEY_7004b=pageup # key marked PAGE UP
-      KEYBOARD_KEY_70005=left # key marked PAUSE
-      KEYBOARD_KEY_70029=right # key marked START (escape)
-      KEYBOARD_KEY_7003e=right # key marked START (F5)
-      KEYBOARD_KEY_7004e=pagedown # key marked PAGE DOWN
-      KEYBOARD_KEY_70052=b # key marked PREV
-      KEYBOARD_KEY_70051=esc # key marked NEXT
-      KEYBOARD_KEY_700e2=unknown # key marked ALT-TAB
-      KEYBOARD_KEY_7002b=f11 # key marked ALT-TAB
+      KEYBOARD_KEY_7004b=pageup   # key marked PAGE UP    -> previous
+      KEYBOARD_KEY_70005=left     # key marked PAUSE      -> left
+      KEYBOARD_KEY_70029=right    # key marked START #1   -> right
+      KEYBOARD_KEY_7003e=right    # key marked START #2   -> right
+      KEYBOARD_KEY_7004e=pagedown # key marked PAGE DOWN  -> next
+      KEYBOARD_KEY_70052=b        # key marked PREV       -> toggle blank mode
+      KEYBOARD_KEY_70051=esc      # key marked NEXT       -> toggle overview mode
+      KEYBOARD_KEY_700e2=unknown  # key marked ALT-TAB #1 -> nothing 
+      KEYBOARD_KEY_7002b=f11      # key marked ALT-TAB #2 -> full screen
 
 The formula `b0003v0EF5p3014*` is constructed chaining letter `b`, bus value 0x3 using 4 digits (`0003`), letter `v` vendor value 0xef5 using 4 digits (`0EF5`), letter `p`, product value 0x3014 using 4 digits (`3014`), a star `*`. Very important, hex digits **should be capitalized**.
 
