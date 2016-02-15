@@ -39,7 +39,7 @@ As root, create a file `/etc/udev/hwdb.d/61-smart-pointer.hwdb` and put in it so
       KEYBOARD_KEY_700e2=unknown # key marked ALT-TAB
       KEYBOARD_KEY_7002b=f11 # key marked ALT-TAB
 
-The formula `b0003v0EF5p3014*` is constructed chaining `b`, bus value 0x3 using 4 digits (`0003`), `v` vendor value 0xef5 using 4 digits (`0EF5`), `p`, product value 0x3014 using 4 digits (`3014`), a star `*`. Very important, hex digits **should be capitalized**.
+The formula `b0003v0EF5p3014*` is constructed chaining letter `b`, bus value 0x3 using 4 digits (`0003`), letter `v` vendor value 0xef5 using 4 digits (`0EF5`), letter `p`, product value 0x3014 using 4 digits (`3014`), a star `*`. Very important, hex digits **should be capitalized**.
 
 To give the value `pageup` to top key having scancode 0x7004b, write
 
