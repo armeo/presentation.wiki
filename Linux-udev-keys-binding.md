@@ -6,7 +6,7 @@ Run it
 
     sudo evtest
 
-Find the smart pointer entry for example
+Find the smart pointer entry, for example
 
     /dev/input/event6:	Gaon-Int Wireless Presenter
 
