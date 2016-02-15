@@ -27,7 +27,7 @@ Other interesting values were written at the beginning:
 
 As root, create a file `/etc/udev/hwdb.d/61-smart-pointer.hwdb` and put in it something similar to
 
-    #Smart pointer UP4-SP-800 binding example
+    ### Smart pointer UP4-SP-800 binding example ###
     evdev:input:b0003v0EF5p3014*
       KEYBOARD_KEY_7004b=pageup # key marked PAGE UP
       KEYBOARD_KEY_70005=left # key marked PAUSE
