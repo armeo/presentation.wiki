@@ -15,11 +15,11 @@ Or interrupt and restart `evtest` giving the device path
 
     sudo evtest /dev/input/event6
 
-Click on device buttons and read value after `(MSC_SCAN),`
+Click on device buttons and read scancode after `(MSC_SCAN), value`
 
     Event: time 1455575367.579903, type 4 (EV_MSC), code 4 (MSC_SCAN), value 7004b
 
-The interesting value is the scancode `7004b`.
+The scancode is here `7004b`.
 
 Other interesting values were written at the beginning:
 
