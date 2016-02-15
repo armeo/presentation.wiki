@@ -48,7 +48,7 @@ To give the value `pageup` to top key having scancode 0x7004b, write
 The word `pageup` on the right of `=` sign comes from https://hal.freedesktop.org/quirk/quirk-keymap-list.txt.
 
 For UP4-SP-800 smart pointer, the keys START and ALT-TAB are special. START generates alternatively scancodes 
-`0x70029` and `0x7003e`. ALT-TAB generates 7scancode `0x700e2` followed by scancode `0x7002b`. Here `f11` is used as full screen command on Chrome, Firefox, etc.
+`0x70029` and `0x7003e`. ALT-TAB generates scancode `0x700e2` followed by scancode `0x7002b`. Here `f11` is used as full screen command on Chrome, Firefox, etc.
 
 To take into account the content of the file, call
 
