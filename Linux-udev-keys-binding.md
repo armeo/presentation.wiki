@@ -55,8 +55,7 @@ To take into account the content of the file, call
     sudo udevadm hwdb --update
     sudo udevadm trigger
 
-
-
+Tested on Ubuntu 15.10
 
 
  
