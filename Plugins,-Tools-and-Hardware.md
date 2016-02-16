@@ -80,7 +80,7 @@ Useful tools for working with reveal.js.
 
 ## Hardware
 
-**Satechi SP-800 ([Amazon](http://www.amazon.com/Satechi-Smart-Pointer-Wireless-Presenter-Function/dp/B005LJMR8S))**
+**Satechi SP-600 ([Amazon](http://www.amazon.com/Satechi-Smart-Pointer-Wireless-Presenter-Function/dp/B005LJMR8S))**
 
 7 keys plus laser: [[Linux udev keys binding]]
 
