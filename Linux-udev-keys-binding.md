@@ -19,7 +19,7 @@ First, read the line `Input device ID:`
 
     Input device ID: bus 0x3 vendor 0xef5 product 0x3014 version 0x100
 
-memorize bus, vendor and product values using 4 capitalized digits without 0x: `0003` `0EF5` `3014`. They will be used later.
+Memorize bus, vendor and product values using 4 capitalized digits without 0x: `0003` `0EF5` `3014`. They will be used later.
 
 Now click on device buttons and read scancode after `(MSC_SCAN), value`
 
