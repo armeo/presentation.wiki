@@ -5,7 +5,7 @@ http://www.lynda.com/CSS-tutorials/Online-Presentations-revealjs/137904-2.html
 https://github.com/nicolasiensen/reveal.js-sinatra
 
 "Adding mouse click navigation to Reveal.js"  
-http://www.raymondcamden.com/index.cfm/2012/10/20/Adding-mouse-click-navigation-to-revealjs
+http://www.raymondcamden.com/2012/10/20/Adding-mouse-click-navigation-to-revealjs/
 
 "Push reveal.js notes into the console"  
 http://www.raymondcamden.com/index.cfm/2012/8/15/Push-revealjs-notes-into-the-console
