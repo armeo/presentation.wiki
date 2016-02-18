@@ -7,6 +7,7 @@ Featured:
 * [Mass of Planets | Explore the solar system with hand gestures](http://lightning.fm/massofplanets/)
 
 Feel free to edit this page and add your own presentations below:
+* [Introduction to javascript and max/msp with javascript](http://www.hems.io/max.js)
 * [The Arab Uprisings Five Years On](http://www.cfr.org/middle-east-and-north-africa/arab-uprisings-five-years/p37375)
 * [Presentador- automatically creates presentations](http://presentr.tk/)
 * [Custom Lint rules - Improve your code quality with dedicated conventions](http://a11n.github.io/lint-workshop-slides/) by [André Diermann](https://github.com/a11n) at [Droidcon Berlin 2015](http://droidcon.de)
