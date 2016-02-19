@@ -141,3 +141,4 @@ Feel free to edit this page and add your own presentations below:
 * [Field Hockey 2015 Rule Changes](http://www.sportplan.net/drills/Hockey/present/rules/) by [Sportplan](http://www.sportplan.net)
 * [Portfolio of Sachin Bansal](http://reveal.sachinbansal.me) by [@sachinb94](https://github.com/sachinb94)
 * [SSH Cookbook v2](http://www.jmrenouard.fr/sshcookbook/#/) by [@jmrenouard](https://github.com/jmrenouard)
+* [Palme's Last Walk (in Swedish)](http://www.expressen.se/nyheter/palmes-sista-steg/) by [@johanbjurling](https://github.com/johanbjurling) et al for Expressen.se.
