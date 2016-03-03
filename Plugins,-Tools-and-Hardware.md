@@ -13,6 +13,9 @@ A collection of plugins https://github.com/rajgoel/reveal.js-plugins/ including:
 - [mathsvg](https://github.com/rajgoel/reveal.js-plugins/tree/master/mathsvg):
  An extension of the math.js plugin allowing to render LaTeX expressions in SVG.
 
+Plugin to add real-time data retrieving over MQTT to your slides.   
+https://github.com/roccomuso/reveal.js-mqtt-plugin
+
 A plugin for animated svg
 https://github.com/rajgoel/reveal.js/tree/animate/plugin/animate ([Demo](http://courses.telematique.eu/reveal.js-animate/index.html#/20))
 
