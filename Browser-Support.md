@@ -5,7 +5,7 @@ Currently, reveal.js has four tiers of browser support:
 3. All slides in one tall, scrollable page
 4. Not supported
 
-1st tier: __Chrome__, __Safari__, __Firefox__, __Opera__ and __IE10-11__.  
+1st tier: __Chrome__, __Safari__, __Firefox__, __Opera__, __Edge__ and __IE10-11__.  
 2nd tier: __IE9__, __Firefox 3.6__.  
 3rd tier: __IE8__.   
 4th tier: __IE7 and lower__, __all non-JavaScript browsers__.  
