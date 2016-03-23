@@ -64,6 +64,7 @@ Feel free to edit this page and add your own presentations below:
 * [Showcasing mobile websites for vacation in Germany] (http://www.accessio.mobi/rvl/urlaub-deutschland.cfm) by [Eckard Ritter] (https://github.com/xsmobi)
 * [Video streaming on the Web](http://arild.github.com/fagdag_aug2012)
 * [Knockout.js for dealing with complex UI](http://arild.github.com/fagdag_nov2012)
+* [Machine Learning Introduction](http://pieroit.github.io/machine-learning-open-course/index.html#/) by [pieroit](http://pieroit.org/portfolio)
 * [Machine Learning Tutorial](http://www.cip.ifi.lmu.de/~nickel/iswc2012-slides/) by [Maximilian Nickel](http://www.cip.ifi.lmu.de/~nickel/)
 * [Introduction to Haskell](http://shuklan.com/haskell/lec01.html) by [Nishant Shukla](http://shuklan.com)
 * [WebGL through Three JS](http://dimroc.github.com/reveal.js-threejs/) by [Dimitri Roche](https://github.com/dimroc)
