@@ -71,6 +71,9 @@ https://github.com/stevegrunwell/reveal-ga
 Plugin to add real-time data retrieving over MQTT to your slides.   
 https://github.com/roccomuso/reveal.js-mqtt-plugin
 
+Embed code samples taken directly from source files in your slides.
+https://github.com/ldionne/reveal-sampler
+
 ## Tools
 Useful tools for working with reveal.js.
 
