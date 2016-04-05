@@ -74,6 +74,9 @@ https://github.com/roccomuso/reveal.js-mqtt-plugin
 Embed code samples taken directly from source files in your slides.
 https://github.com/ldionne/reveal-sampler
 
+Print the speaker notes from a reveal.js presentation
+https://gist.github.com/geek1011/1841acca111b7dbb3cd902497f255ba0
+
 ## Tools
 Useful tools for working with reveal.js.
 
