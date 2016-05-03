@@ -144,3 +144,4 @@ Feel free to edit this page and add your own presentations below:
 * [SSH Cookbook v2](http://www.jmrenouard.fr/sshcookbook/#/) by [@jmrenouard](https://github.com/jmrenouard)
 * [Palme's Last Walk (in Swedish)](http://www.expressen.se/nyheter/palmes-sista-steg/) by [@johanbjurling](https://github.com/johanbjurling), [@evestlund](https://github.com/evestlund) et al for Expressen.se.
 * [Showing Research, Understanding, Design, and Enthusiasm for a new Job Opportunity](http://jwgoldsmith.github.io/carto-design-presentation) by [@jwgoldsmith](https://github.com/jwgoldsmith)
+* [Why Docker?](http://duyetdev.github.io/why-docker) by [@duyetdev](https://github.com/duyetdev)
