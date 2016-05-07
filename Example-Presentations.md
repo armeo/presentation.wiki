@@ -11,7 +11,6 @@ Feel free to edit this page and add your own presentations below:
 * [The Arab Uprisings Five Years On](http://www.cfr.org/middle-east-and-north-africa/arab-uprisings-five-years/p37375)
 * [Presentador- automatically creates presentations](http://presentr.tk/)
 * [Custom Lint rules - Improve your code quality with dedicated conventions](http://a11n.github.io/lint-workshop-slides/) by [André Diermann](https://github.com/a11n) at [Droidcon Berlin 2015](http://droidcon.de)
-* [Fine Balance Technical Services - Digital Portfolio](http://dev.waybackhome.ca) by [@markriser](https://github.com/markriser/reveal.js/tree/mark-riser)
 * [Audio slideshows with Reveal.js](http://courses.telematique.eu/audio-slideshow/) by [@rajgoel](https://github.com/rajgoel/reveal.js/tree/audio-slideshow/plugin/audio-slideshow)
 * [Innovation in Technical Communication](http://tomjohnson1492.github.io/innovation/) by [@tomjohnson](http://idratherbewriting.com/2015/03/11/reveal-js-an-html5-alternative-to-powerpoint-with-support-for-svg-graphics/)
 * [Betting the Company on a Graph Database](http://aseemk.com/talks/neo4j-lessons-learned) by [@aseemk](https://github.com/aseemk)
