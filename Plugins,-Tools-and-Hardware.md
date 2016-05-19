@@ -15,6 +15,8 @@ A collection of plugins https://github.com/rajgoel/reveal.js-plugins/ including:
 - [spreadsheet](https://github.com/rajgoel/reveal.js-plugins/tree/master/spreadsheet) :
  A plugin for adding Excel-like spreadsheets with formulas ([Demo](http://courses.telematique.eu/reveal.js-plugins/spreadsheet-demo.html))
 
+Slide accessibility plugin
+https://github.com/marcysutton/reveal-a11y
 
 A plugin for animated svg
 https://github.com/rajgoel/reveal.js/tree/animate/plugin/animate ([Demo](http://courses.telematique.eu/reveal.js-animate/index.html#/20))
