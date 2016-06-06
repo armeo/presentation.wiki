@@ -89,6 +89,7 @@ Useful tools for working with reveal.js.
 - [runnable.com](http://runnable.com/U51EjgiOZqRA3HoV/basic-reveal-js-example-for-node-javascript-and-presentations) Live editable example of the source code.
 - [prez](https://github.com/lmtm/prez) Generate Reveal.js slideshows from a set of markdowns.
 - [deck2pdf](https://github.com/melix/deck2pdf) Command-line tool for converting decks to PDF
+- [decktape](https://github.com/astefanutti/decktape) Another command-line tool for converting decks to PDF using PhantomJS
 - [uncloak](https://github.com/lmtm/uncloak) Reveal.js theme editor to tweak colors and font styles in a live GUI.
 - [cleaver](https://github.com/sudodoki/reveal-cleaver-theme) Reveal-cleaver-theme enables you to easily create a very easy way reveal.js slideshow from a dummy markdown file.
 
