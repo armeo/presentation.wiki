@@ -144,3 +144,4 @@ Feel free to edit this page and add your own presentations below:
 * [Showing Research, Understanding, Design, and Enthusiasm for a new Job Opportunity](http://jwgoldsmith.github.io/carto-design-presentation) by [@jwgoldsmith](https://github.com/jwgoldsmith)
 * [Why Docker?](http://duyetdev.github.io/why-docker) by [@duyetdev](https://github.com/duyetdev)
 * [Multi-Level Annotation of Natural Scenes](http://aytic.github.io/Multi-Level-Annotation) by [@aytic](https://github.com/aytic)
+* [Portfolio of a visual designer](http://marinaroot.github.io/) by [@marinaroot](https://github.com/marinaroot) (contains custom menu + [open-sourced on github](https://github.com/marinaroot/marinaroot.github.io))
