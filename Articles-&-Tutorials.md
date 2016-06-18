@@ -8,7 +8,7 @@ https://github.com/nicolasiensen/reveal.js-sinatra
 http://www.raymondcamden.com/2012/10/20/Adding-mouse-click-navigation-to-revealjs/
 
 "Push reveal.js notes into the console"  
-http://www.raymondcamden.com/index.cfm/2012/8/15/Push-revealjs-notes-into-the-console
+https://www.raymondcamden.com/2012/08/15/Push-revealjs-notes-into-the-console/
 
 "Presentations With Reveal.js and HTML5: Better Than PowerPoint"  
 http://www.noupe.com/javascript/presentations-with-reveal-js-html5-better-than-powerpoint-72609.html
