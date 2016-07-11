@@ -82,6 +82,9 @@ https://github.com/ldionne/reveal-sampler
 Print the speaker notes from a reveal.js presentation
 https://gist.github.com/geek1011/1841acca111b7dbb3cd902497f255ba0
 
+Embed local media (including live video) into a reveal.js presentation
+https://github.com/pragdave/reveal-embed-video
+
 ## Tools
 Useful tools for working with reveal.js.
 
