@@ -145,3 +145,4 @@ Feel free to edit this page and add your own presentations below:
 * [Why Docker?](http://duyetdev.github.io/why-docker) by [@duyetdev](https://github.com/duyetdev)
 * [Multi-Level Annotation of Natural Scenes](http://aytic.github.io/Multi-Level-Annotation) by [@aytic](https://github.com/aytic)
 * [Portfolio of a visual designer](http://marinaroot.github.io/) by [@marinaroot](https://github.com/marinaroot) (contains custom menu + [open-sourced on github](https://github.com/marinaroot/marinaroot.github.io))
+* [Portfolio of a multidisciplinary designer](http://evgeny-romanchenko.com/)
